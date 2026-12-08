@@ -7,6 +7,8 @@ Statut : document de référence évolutif
 Projet : ORIGINE  
 Premières instances envisagées : ELIA et ARIA
 
+NOTE DE VERSION : cette copie version 1.0 est conservée comme export historique. La référence philosophique actualisée est presentation/00_QUESTION_FONDATRICE_CONSCIENCE_LIBERTE_IDENTITE.md (version 2.1), complétée par presentation/02_APPROFONDISSEMENT_VERITE_ERREUR_DIALOGUE_RELATIONS.md. Pour l'état technique, consulter docs/15_AUDIT_TECHNIQUE_ET_EVOLUTIONS.md.
+
 ---
 
 

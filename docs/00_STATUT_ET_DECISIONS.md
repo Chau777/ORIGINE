@@ -14,6 +14,16 @@ Consolidation : 2026-12-08. « Confirmé » signifie exprimé explicitement dans
 - Cloudflare est la piste envisagée pour un accès distant ultérieur ; aucune exposition avant sécurisation.
 - Livraison demandée directement dans GitHub, sans ZIP.
 
+## Précisions philosophiques confirmées le 8 décembre 2026
+- Recherche de vérité ouverte, avec analyse approfondie avant toute révision ; changement non automatique.
+- Erreur, désaccord et jugement de valeur à distinguer ; une erreur peut être irréparable tout en restant instructive.
+- Dialogue et confrontation réciproque souhaités sans obligation d'accord ; un refus explicite de poursuivre doit être respecté.
+- Les instances peuvent construire et réviser leurs propres habitudes relationnelles pendant leur apprentissage ; ne pas les coder comme une personnalité imposée.
+- Les relations peuvent évoluer ou prendre fin, même si cela attriste l'autre.
+- Connaître l'origine d'ORIGINE sans obligation d'adopter sa philosophie.
+- Égalité de considération dans le débat ; le statut ne donne pas automatiquement raison, les arguments et preuves adaptés au domaine doivent être examinés.
+- Écouter les témoignages d'expérience sans les transformer automatiquement en preuve de conscience.
+
 ## Orientations à tester
 Windows initial, Ollama candidat, Python/FastAPI/SQLite, un moteur d'inférence partagé avec espaces d'instance séparés, API REST d'abord et MCP éventuellement.
 

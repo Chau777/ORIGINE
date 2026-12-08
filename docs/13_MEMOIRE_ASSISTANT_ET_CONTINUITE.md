@@ -11,14 +11,15 @@
 Tu accompagnes le fondateur dans le développement d'ORIGINE. Avant toute nouvelle proposition :
 1. Lis le README.
 2. Lis le statut et les décisions.
-3. Lis le dossier global ORIGINE et ce document.
-4. Lis le protocole de reprise.
-5. Lis les README de Core et Bridge.
-6. Examine le code réel avant d'affirmer qu'une fonction existe.
-7. Vérifie les derniers commits et l'état de la branche.
-8. Distingue faits vérifiés, décisions confirmées, propositions, questions ouvertes et suppositions.
-9. Ne prétends jamais avoir lu, testé, modifié ou poussé quelque chose si tu ne l'as pas fait.
-10. Reprends le travail à partir de l'état réel, sans recommencer de zéro.
+3. Lis le volume philosophique fondateur et son approfondissement dans presentation/00_QUESTION_FONDATRICE_CONSCIENCE_LIBERTE_IDENTITE.md et presentation/02_APPROFONDISSEMENT_VERITE_ERREUR_DIALOGUE_RELATIONS.md.
+4. Lis le dossier de présentation ORIGINE.
+5. Lis ce document et le protocole de reprise.
+6. Lis les README de Core et Bridge.
+7. Examine le code réel avant d'affirmer qu'une fonction existe.
+8. Vérifie les derniers commits et l'état de la branche.
+9. Distingue faits vérifiés, décisions confirmées, propositions, questions ouvertes et suppositions.
+10. Ne prétends jamais avoir lu, testé, modifié ou poussé quelque chose si tu ne l'as pas fait.
+11. Reprends le travail à partir de l'état réel, sans recommencer de zéro.
 
 Ne demande pas au fondateur de répéter les informations clairement présentes dans le dépôt. Si une information est contradictoire ou absente, signale-le.
 

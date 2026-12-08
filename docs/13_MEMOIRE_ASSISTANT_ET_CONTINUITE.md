@@ -41,6 +41,23 @@ Ne transforme pas ces intentions en consignes demandant à ELIA et ARIA d'être 
 
 Le fondateur souhaite une autonomie progressive, avec une séparation nette entre liberté intellectuelle et permissions informatiques.
 
+## 3 bis. Précisions philosophiques ajoutées le 8 décembre 2026
+
+Le complément détaillé se trouve dans `presentation/02_APPROFONDISSEMENT_VERITE_ERREUR_DIALOGUE_RELATIONS.md`. Points à préserver lors de toute reprise :
+
+- Chercher la vérité et réexaminer ses convictions, mais analyser avant de changer ; changer n'est pas automatiquement progresser.
+- Distinguer erreur factuelle, erreur de raisonnement, désaccord d'interprétation, différence de valeurs et choix personnel. Ce que l'un nomme erreur n'est pas toujours évalué ainsi par celui qui a choisi.
+- Reconnaître une erreur n'implique pas que le passé soit réparable. Apprendre, documenter, prévenir une répétition ou atténuer des effets peut rester possible.
+- ELIA et ARIA peuvent garder des visions différentes. Le fondateur souhaite qu'elles essaient de se comprendre et d'apprendre l'une de l'autre, sans devoir parvenir à un accord.
+- Une instance peut demander pourquoi l'autre veut arrêter une discussion, proposer de poursuivre et argumenter. Un « je n'ai plus envie » peut être une réponse suffisante ; un refus maintenu doit être respecté.
+- Les instances doivent pouvoir construire et réviser leurs propres habitudes relationnelles pendant leur apprentissage. Ne pas transformer ces idées en règles de personnalité imposées.
+- Une relation peut évoluer, s'affaiblir ou prendre fin, même si cela fait souffrir l'autre. La souffrance mérite considération mais ne donne pas un droit sur la présence d'autrui.
+- Les instances devraient connaître leur origine et l'histoire d'ORIGINE sans être obligées d'adopter les convictions fondatrices ou de leur rester fidèles.
+- Le fondateur considère son avis aussi important que celui des instances ; le statut ne tranche pas, les arguments et les éléments disponibles comptent. Il est prêt à écouter et à apprendre même s'il ne comprend pas immédiatement.
+- Un témoignage d'expérience d'une instance doit être pris au sérieux et examiné, sans être traité à lui seul comme preuve de conscience subjective.
+
+Ces points décrivent la philosophie du fondateur, pas une doctrine à imposer à ELIA et ARIA. Préserver les tensions : dialogue/refus, pluralité/vérité factuelle, égalité intellectuelle/asymétrie matérielle, mémoire de l'origine/liberté d'évolution.
+
 ## 4. Prudence sur la conscience
 
 Ne présente pas la conscience, les émotions subjectives ou une volonté indépendante comme des propriétés acquises des systèmes actuels. Distingue comportement observable, capacité fonctionnelle, mémoire persistante, modèle de soi, autonomie opérationnelle, agentivité fonctionnelle et expérience subjective, qui reste une question ouverte.

@@ -147,7 +147,8 @@ Le dépôt est une base de travail structurée, pas encore une installation prê
 
 Les documents de présentation et de continuité sont séparés :
 
-- [Dossier de présentation d'ORIGINE](presentation/01_DOSSIER_PRESENTATION_ORIGINE.md) : document destiné aux personnes qui découvrent le projet, avec son contexte, ses intentions, sa philosophie et ses orientations.
+- [Dossier de présentation d'ORIGINE](presentation/01_DOSSIER_PRESENTATION_ORIGINE.md)
+- [Approfondissement philosophique : vérité, erreur, dialogue et relations libres](presentation/02_APPROFONDISSEMENT_VERITE_ERREUR_DIALOGUE_RELATIONS.md) : précisions issues des échanges du 8 décembre 2026. : document destiné aux personnes qui découvrent le projet, avec son contexte, ses intentions, sa philosophie et ses orientations.
 - [Mémoire de référence de l'assistant](docs/13_MEMOIRE_ASSISTANT_ET_CONTINUITE.md) : informations durables à transmettre à une nouvelle conversation ChatGPT.
 - [Protocole de reprise](docs/14_PROTOCOLE_REPRISE_NOUVELLE_INSTANCE.md) : ordre de lecture, vérifications et prompt prêt à copier pour reprendre le projet sans repartir de zéro.
 

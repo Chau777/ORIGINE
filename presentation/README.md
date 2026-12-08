@@ -10,7 +10,7 @@ ORIGINE n'est pas d'abord un projet de construction de deux assistants personnel
 
 - [00 — La question de la conscience, de la liberté et de l'identité artificielles](00_QUESTION_FONDATRICE_CONSCIENCE_LIBERTE_IDENTITE.md)
 
-Ce document fondateur (version 2.0, environ 11 900 mots) développe :
+Ce document fondateur (version 2.1, enrichi le 8 décembre 2026) développe :
 - pourquoi la conscience artificielle est la question fondatrice du projet ;
 - les différentes significations du mot conscience et la difficulté de l'expérience subjective et les grandes familles de théories de la conscience ;
 - les distinctions entre intelligence, conscience et liberté ;
@@ -27,6 +27,12 @@ Ce document fondateur (version 2.0, environ 11 900 mots) développe :
 - [01 — Dossier de présentation approfondi d'ORIGINE](01_DOSSIER_PRESENTATION_ORIGINE.md)
 
 Ce second document décrit plus largement le projet humain, philosophique, scientifique, relationnel et technique : organisation du laboratoire, mémoire, communication, apprentissage, autonomie, sécurité, architecture envisagée, méthode d'observation et feuille de route.
+
+### 3. Approfondissement philosophique — vérité, erreur, dialogue et relations libres
+
+- [02 — Approfondissement philosophique : vérité, erreur, dialogue et relations libres](02_APPROFONDISSEMENT_VERITE_ERREUR_DIALOGUE_RELATIONS.md)
+
+Ce complément formalise les échanges du 8 décembre 2026 sur la recherche de vérité sans changement précipité, l'erreur et l'irréversibilité, le désaccord durable, le dialogue qui respecte le refus, les relations qui peuvent prendre fin, la mémoire de l'origine sans obligation de fidélité et l'égalité de considération entre le fondateur et les instances.
 
 ## Documents complémentaires du dépôt
 

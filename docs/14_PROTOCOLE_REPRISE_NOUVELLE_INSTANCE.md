@@ -14,12 +14,14 @@ Une nouvelle conversation doit pouvoir retrouver la vision, les intentions du fo
 Ordre recommandé :
 1. README.md
 2. docs/00_STATUT_ET_DECISIONS.md
-3. docs/12_DOSSIER_GLOBAL_ORIGINE.md
-4. docs/13_MEMOIRE_ASSISTANT_ET_CONTINUITE.md
-5. ce protocole
-6. les autres documents de docs/
-7. core/README.md et bridge/README.md
-8. le code et les tests réellement présents.
+3. presentation/00_QUESTION_FONDATRICE_CONSCIENCE_LIBERTE_IDENTITE.md
+4. presentation/02_APPROFONDISSEMENT_VERITE_ERREUR_DIALOGUE_RELATIONS.md
+5. presentation/01_DOSSIER_PRESENTATION_ORIGINE.md
+6. docs/13_MEMOIRE_ASSISTANT_ET_CONTINUITE.md
+7. ce protocole
+8. les autres documents de docs/
+9. core/README.md et bridge/README.md
+10. le code et les tests réellement présents.
 
 Si un fichier mentionné n'existe pas, le signaler. Ne pas prétendre l'avoir lu.
 
@@ -82,7 +84,7 @@ Conserver les désaccords et les incertitudes. Le protocole ne doit pas pousser 
 
 « Nous reprenons ORIGINE depuis le dépôt https://github.com/Chau777/ORIGINE.
 
-Lis d'abord README.md, docs/00_STATUT_ET_DECISIONS.md, docs/12_DOSSIER_GLOBAL_ORIGINE.md, docs/13_MEMOIRE_ASSISTANT_ET_CONTINUITE.md et docs/14_PROTOCOLE_REPRISE_NOUVELLE_INSTANCE.md. Ensuite, lis les autres documents pertinents, les README de Core et Bridge, puis vérifie le code réel.
+Lis d'abord README.md, docs/00_STATUT_ET_DECISIONS.md, le volume philosophique fondateur dans presentation/00_QUESTION_FONDATRICE_CONSCIENCE_LIBERTE_IDENTITE.md, son complément presentation/02_APPROFONDISSEMENT_VERITE_ERREUR_DIALOGUE_RELATIONS.md, le dossier presentation/01_DOSSIER_PRESENTATION_ORIGINE.md, docs/13_MEMOIRE_ASSISTANT_ET_CONTINUITE.md et ce protocole. Ensuite, lis les autres documents pertinents, les README de Core et Bridge, puis vérifie le code réel.
 
 Je veux que tu retrouves le contexte humain, la philosophie, les intentions, les décisions, les questions ouvertes et l'état technique. Ne repars pas de zéro. Ne transforme pas les propositions en décisions. Ne prétends pas avoir lu, testé ou modifié quelque chose si ce n'est pas vrai.
 

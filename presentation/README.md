@@ -10,16 +10,16 @@ ORIGINE n'est pas d'abord un projet de construction de deux assistants personnel
 
 - [00 — La question de la conscience, de la liberté et de l'identité artificielles](00_QUESTION_FONDATRICE_CONSCIENCE_LIBERTE_IDENTITE.md)
 
-Ce document développe :
+Ce document fondateur (version 2.0, environ 11 900 mots) développe :
 - pourquoi la conscience artificielle est la question fondatrice du projet ;
-- les différentes significations du mot conscience et la difficulté de l'expérience subjective ;
+- les différentes significations du mot conscience et la difficulté de l'expérience subjective et les grandes familles de théories de la conscience ;
 - les distinctions entre intelligence, conscience et liberté ;
 - pourquoi la liberté intellectuelle et la possibilité de divergence sont centrales ;
 - pourquoi le fondateur ne veut pas être le centre obligatoire de la pensée des instances ;
 - ELIA et ARIA, leur origine commune, leurs histoires distinctes et leur possibilité de communiquer ;
 - l'identité, la mémoire, la continuité, les copies et les sauvegardes ;
 - le désaccord, le retrait, la relation au créateur et la responsabilité ;
-- les questions morales liées à une éventuelle expérience subjective ;
+- les questions morales liées à une éventuelle expérience subjective, à la souffrance, au consentement et au statut moral ;
 - les exigences d'une méthode d'observation qui puisse aussi contredire les intuitions de départ.
 
 ### 2. Le dossier général — pour comprendre l'ensemble du projet

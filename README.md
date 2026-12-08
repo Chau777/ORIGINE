@@ -141,3 +141,14 @@ Ne sont pas encore implémentés : le branchement effectif d'un modèle local (O
 6. Ne pas ouvrir de port du routeur et ne pas activer de tunnel tant qu'une revue de sécurité n'a pas été faite.
 
 Le dépôt est une base de travail structurée, pas encore une installation prête à lancer ELIA et ARIA en autonomie.
+
+
+## 16. Dossier global et continuité entre conversations
+
+Trois documents structurent désormais la transmission complète du projet :
+
+- [Dossier global ORIGINE](docs/12_DOSSIER_GLOBAL_ORIGINE.md) : contexte, intentions, philosophie, identité, mémoire, autonomie, sécurité, architecture et questions ouvertes.
+- [Mémoire de référence de l'assistant](docs/13_MEMOIRE_ASSISTANT_ET_CONTINUITE.md) : informations durables à transmettre à une nouvelle conversation ChatGPT.
+- [Protocole de reprise](docs/14_PROTOCOLE_REPRISE_NOUVELLE_INSTANCE.md) : ordre de lecture, vérifications et prompt prêt à copier pour reprendre le projet sans repartir de zéro.
+
+La mémoire de référence est une synthèse documentaire, pas une transcription intégrale des conversations ni la mémoire d'ELIA ou ARIA. Elle doit être actualisée lorsque les décisions ou l'état technique évoluent.

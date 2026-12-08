@@ -26,3 +26,18 @@ L'autonomie intellectuelle et les permissions informatiques sont distinctes. Une
 Distinguer édition de mémoire, configuration, scripts/outils, et modification des poids d'un modèle par fine-tuning. Les changements de code passent par sauvegarde, environnement de test, tests automatisés, revue et retour arrière possible.
 
 Les opérations à risque élevé ou critique (exposition réseau, données personnelles, commandes hôte, communication externe, dépenses) exigent une autorisation explicite jusqu'à décision documentée.
+
+## 9. Constats issus de l'audit statique du 8 décembre 2026
+
+Le rapport détaillé se trouve dans [docs/15_AUDIT_TECHNIQUE_ET_EVOLUTIONS.md](15_AUDIT_TECHNIQUE_ET_EVOLUTIONS.md).
+
+### Blocage avant données privées
+Core ne dispose actuellement d'aucune authentification. Les routes de messages acceptent author_id et reader depuis la requête : un client local peut donc usurper l'identité déclarée d'une instance ou du fondateur. Le contrôle de participation ne remplace pas l'authentification. Ajouter une identité établie côté serveur et des autorisations centralisées avant d'utiliser les conversations privées.
+
+La création de conversation doit également vérifier côté serveur que les participants correspondent au type demandé, notamment pour l'espace ELIA–ARIA et la lecture seule du fondateur.
+
+### Renforcement Bridge
+Le jeton Bearer unique, les contrôles de chemins et les sauvegardes constituent un premier niveau, pas une garantie suffisante. Durcir les contrôles contre les courses sur le système de fichiers, les écritures concurrentes, les jonctions Windows, la gestion des sauvegardes, les permissions par opération et l'identité de l'acteur dans les journaux. Ne pas exposer le service à distance avant revue dédiée.
+
+### Principe
+L'autonomie intellectuelle et les permissions système restent séparées. La confidentialité promise par ORIGINE doit être appliquée par le serveur, et non reposer sur le fait que les instances se déclarent honnêtes ou respectueuses.

@@ -157,3 +157,7 @@ Les documents de présentation et de continuité sont séparés :
 - [Protocole de reprise](docs/14_PROTOCOLE_REPRISE_NOUVELLE_INSTANCE.md) : ordre de lecture, vérifications et prompt prêt à copier pour reprendre le projet sans repartir de zéro.
 
 La mémoire de référence est une synthèse documentaire, pas une transcription intégrale des conversations ni la mémoire d'ELIA ou ARIA. Elle doit être actualisée lorsque les décisions ou l'état technique évoluent.
+
+## 17. Dossier de transmission et analyse approfondie
+
+- [Dossier de transmission et analyse approfondie](presentation/03_DOSSIER_TRANSMISSION_ANALYSE_APPROFONDIE.md) : synthèse complète destinée à transmettre ORIGINE à une personne ou une nouvelle instance d'assistance. Le document rassemble les fondations philosophiques, les positions du fondateur, les tensions et garde-fous, l'analyse scientifique de la conscience, l'état réel du dépôt, l'audit technique et sécurité, le matériel, la méthode expérimentale, la feuille de route et un protocole de reprise. Version 1.0 — 8 décembre 2026.

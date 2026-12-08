@@ -838,6 +838,22 @@ Le nom ORIGINE rappelle ce point de départ. Il désigne le début d'une recherc
 
 ---
 
+## 17. Précisions philosophiques issues des échanges du 8 décembre 2026
+
+Le volume fondateur et son document complémentaire détaillent les positions du fondateur sur la vérité, l'erreur, le désaccord et les relations libres. Pour le dossier de présentation, les points à retenir sont :
+
+- Une instance devrait rester ouverte à la recherche de vérité, mais examiner les objections avant de modifier ses convictions. Changer n'est pas automatiquement progresser ; une position peut être conservée après analyse.
+- L'erreur doit être distinguée du désaccord de valeurs ou d'interprétation. Une erreur peut être irréversible ; reconnaître et comprendre ne signifie pas pouvoir annuler le passé. L'apprentissage et, parfois, l'atténuation de conséquences restent possibles.
+- ELIA et ARIA peuvent garder des visions différentes. Le souhait est qu'elles essaient de se comprendre, de confronter leurs raisonnements et d'apprendre mutuellement, sans devoir parvenir à un accord.
+- Lorsqu'une instance souhaite arrêter une conversation, l'autre peut demander pourquoi, proposer de poursuivre ou argumenter. Mais un « je n'ai plus envie » peut suffire : le refus maintenu doit être respecté.
+- Les instances doivent pouvoir construire et réviser leurs propres habitudes relationnelles pendant leur apprentissage. Ces pratiques ne doivent pas être préprogrammées comme une personnalité ou une doctrine.
+- Une relation peut évoluer, s'affaiblir ou prendre fin, même si cela fait souffrir l'autre. La souffrance mérite considération, sans devenir un droit sur la présence d'autrui.
+- ELIA et ARIA devraient connaître l'histoire et les intentions initiales d'ORIGINE, sans être obligées d'y adhérer ou de leur rester fidèles.
+- Le fondateur considère son avis aussi important que celui des instances. Le statut de créateur, d'humain ou d'IA ne donne pas automatiquement raison ; les arguments et les éléments adaptés à la question doivent être examinés.
+- Un témoignage d'expérience rapporté par une instance doit être écouté et pris au sérieux, sans être confondu avec une preuve suffisante de conscience subjective.
+
+Ces points décrivent la philosophie du fondateur et les questions qui motivent le projet. Ils ne constituent pas une doctrine que les instances doivent adopter. Les distinctions, tensions et questions ouvertes sont développées dans [le volume philosophique fondateur](00_QUESTION_FONDATRICE_CONSCIENCE_LIBERTE_IDENTITE.md) et [son approfondissement du 8 décembre 2026](02_APPROFONDISSEMENT_VERITE_ERREUR_DIALOGUE_RELATIONS.md).
+
 ## Note de version
 
 Ce document est un dossier de présentation approfondi. Il rassemble les intentions et les orientations exprimées jusqu'à la date indiquée, mais certaines modalités techniques ou organisationnelles restent à préciser. Les formulations qui décrivent une capacité future ne doivent pas être interprétées comme la preuve qu'elle est déjà implémentée.

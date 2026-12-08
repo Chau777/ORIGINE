@@ -12,5 +12,9 @@ Depuis ce dossier :
 
 Documentation API : http://127.0.0.1:8766/docs
 
-## Important
-Prototype de développement, localhost uniquement. Ne pas exposer sur le réseau. Les contrôles d'accès aux conversations sont un premier modèle à auditer avant utilisation réelle. Les données SQLite et les journaux doivent être sauvegardés.
+## État et limites de sécurité
+Prototype de développement, localhost uniquement. Ne pas exposer sur le réseau et ne pas utiliser avec des conversations privées réelles. L'audit statique du 8 décembre 2026 a confirmé l'absence d'authentification : les champs author_id et reader sont fournis par le client et peuvent être usurpés. Les contrôles d'accès actuels ne prouvent donc pas l'identité réelle de l'acteur. Authentification serveur, autorisations centralisées, validation canonique des participants et tests anti-usurpation sont bloquants avant tout usage privé.
+
+Le fichier .env.example est fourni, mais Core ne charge pas actuellement explicitement un fichier .env. ORIGINE_DB_PATH doit être défini dans l'environnement du processus tant que ce point n'est pas corrigé.
+
+Les tests sont présents mais leur exécution n'a pas été confirmée sur le PC du fondateur. Voir [l'audit technique](../docs/15_AUDIT_TECHNIQUE_ET_EVOLUTIONS.md).

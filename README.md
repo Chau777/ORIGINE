@@ -116,3 +116,28 @@ ORIGINE est un projet expérimental. Les termes autonomie, identité, apprentiss
 ---
 
 **Règle essentielle : ORIGINE doit rester un espace de recherche, pas un programme destiné à fabriquer des réponses conformes aux attentes de son créateur.** Le but est de créer les conditions d'une exploration honnête, documentée et évolutive, où les conclusions peuvent être discutées, contestées et révisées.
+
+
+## 13. Organisation actuelle du dépôt
+
+- `docs/` : fondations, charte, mémoire, espaces, recherche, sécurité, matériel, feuille de route, glossaire, historique consolidé et plan de tests.
+- `core/` : premier backend local de gestion des instances, identités, mémoires, événements et conversations.
+- `bridge/` : API locale de lecture/écriture contrôlée du workspace.
+- `README.md` : vue d'ensemble du projet.
+
+## 14. État réel de l'implémentation
+
+Les documents et un premier socle de code ont été ajoutés. Le noyau Core et Bridge sont des prototypes initiaux ; ils n'ont pas encore été exécutés ni validés sur le PC du fondateur. Les tests sont écrits mais leur exécution reste à faire.
+
+Ne sont pas encore implémentés : le branchement effectif d'un modèle local (Ollama ou autre), les personnalités/configurations initiales des instances, l'interface web, le scheduler autonome, le moteur de partage complet, les sauvegardes intégrées au Core, l'isolation OS du code Python, le connecteur MCP et l'accès distant Cloudflare.
+
+## 15. Première validation locale
+
+1. Vérifier la configuration matérielle et la version de Windows.
+2. Installer et tester séparément le moteur local choisi.
+3. Installer Core et Bridge dans des environnements Python distincts.
+4. Exécuter les tests automatisés et corriger les échecs.
+5. Garder les deux services liés à 127.0.0.1.
+6. Ne pas ouvrir de port du routeur et ne pas activer de tunnel tant qu'une revue de sécurité n'a pas été faite.
+
+Le dépôt est une base de travail structurée, pas encore une installation prête à lancer ELIA et ARIA en autonomie.

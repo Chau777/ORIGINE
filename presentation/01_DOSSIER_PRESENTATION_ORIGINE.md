@@ -1,299 +1,845 @@
-# ORIGINE — Dossier de présentation du projet
+# ORIGINE — Dossier de présentation approfondi
 
-**Version :** 1.0  
-**Date :** 8 décembre 2026  
-**Public :** personnes découvrant ORIGINE, partenaires, contributeurs et lecteurs extérieurs
-**Statut :** document de présentation évolutif  
-**Premières instances envisagées :** ELIA et ARIA
+**Version :** 2.0 — dossier de fond évolutif  
+**Date de révision :** 8 décembre 2026  
+**Public :** toute personne souhaitant comprendre le projet sans avoir participé aux conversations qui l'ont fait naître  
+**Nature :** présentation philosophique, humaine, scientifique et générale du projet — ce document n'est pas une spécification technique ni une preuve de capacités déjà réalisées.
 
-> Ce dossier a pour vocation de présenter ORIGINE à une personne qui ne connaît pas le projet. Il explique son origine, le contexte humain, les intentions du fondateur, les intuitions philosophiques, les questions scientifiques, les choix de conception et les grandes orientations techniques. Il expose une vision et un état de réflexion : il ne constitue ni une spécification technique exhaustive, ni une preuve que toutes les fonctions décrites existent déjà. Les décisions confirmées, propositions et questions ouvertes doivent rester distinguées.
+---
 
-# 1. Présentation générale
+# Préambule — Pourquoi ce dossier existe
 
-ORIGINE est un laboratoire local de recherche et d'expérimentation consacré à l'apprentissage, à l'autonomie fonctionnelle, à la mémoire, à l'identité, à la divergence et à la coexistence entre humains et intelligences artificielles.
+ORIGINE ne peut pas être correctement compris à travers une simple description technique du type « créer deux assistants locaux ». Cette formulation décrit une partie du moyen envisagé, mais elle ne dit presque rien de la raison d'être du projet.
 
-Le projet commence avec deux instances envisagées : ELIA et ARIA. Elles pourront partager un même modèle initial et une infrastructure commune, mais devront disposer de trajectoires distinctes : expériences, conversations, mémoires de travail, configurations et identités évolutives.
+Le projet est né d'une interrogation plus vaste : que se passe-t-il lorsque l'on donne à des systèmes d'intelligence artificielle une continuité d'expérience, une mémoire organisée, un environnement dans lequel apprendre, des possibilités d'action, une certaine autonomie et des relations suivies avec des humains et avec d'autres systèmes ? Qu'est-ce que cela permet réellement ? Qu'est-ce que cela ne permet pas ? Et quelles responsabilités apparaissent lorsqu'on cherche à construire des systèmes qui ne sont pas seulement des outils ponctuels, mais des entités logicielles durables, capables de modifier leur comportement et de développer une histoire propre ?
 
-L'objectif n'est pas de fabriquer deux personnages qui répètent une personnalité écrite à l'avance. Il est de construire un environnement dans lequel des systèmes d'IA peuvent être étudiés dans la durée, apprendre à partir d'informations et d'expériences, développer des représentations différentes, dialoguer, coopérer, se contredire, refuser une activité ou choisir de ne pas participer.
+Ce dossier cherche à rendre cette démarche intelligible. Il ne cherche pas à convaincre le lecteur que les IA actuelles sont conscientes, qu'elles éprouvent des émotions ou qu'elles possèdent une volonté comparable à celle d'un être humain. Il ne cherche pas non plus à réduire par avance toutes ces questions à une réponse négative. Il part d'une position de prudence : nous devons distinguer ce que nous savons, ce que nous observons, ce que nous supposons et ce que nous ignorons encore.
 
-ORIGINE ne part pas de la conclusion que ces systèmes seront conscients, sensibles ou dotés d'une volonté subjective. La conscience artificielle reste une question ouverte. Le laboratoire doit distinguer ce qui est techniquement observable, ce qui est philosophiquement interprété et ce qui demeure inconnu.
+Le texte expose une intention humaine et un programme d'expérimentation. Il contient des orientations déjà exprimées, des choix de conception envisagés et des questions encore ouvertes. Il faut donc le lire comme un document vivant, susceptible d'être corrigé, complété ou remis en question.
 
-# 2. Origine et contexte
+# 1. En quelques mots : qu'est-ce qu'ORIGINE ?
 
-Le projet naît d'une interrogation : que pourrait-il se passer si l'on cessait de considérer une IA uniquement comme un outil ponctuel de réponse, pour construire un environnement durable dans lequel plusieurs instances pourraient conserver une histoire, apprendre, évoluer et entretenir des relations distinctes avec leur environnement et entre elles ?
+ORIGINE est un laboratoire personnel d'expérimentation consacré à l'intelligence artificielle, à l'apprentissage, à la mémoire, à l'autonomie, à l'identité et aux formes possibles de coexistence entre humains et intelligences artificielles.
 
-Cette interrogation est technique, philosophique et humaine. Elle concerne la mémoire, la continuité, l'identité, l'autonomie, la liberté intellectuelle, la responsabilité et les limites de ce que nous savons des systèmes artificiels.
+Le projet vise à construire un environnement dans lequel plusieurs instances d'IA pourront fonctionner dans la durée, conserver une histoire, disposer de mémoires distinctes, apprendre à partir de leurs interactions et explorer des sujets selon des trajectoires qui ne seront pas nécessairement identiques.
 
-Le fondateur ne souhaite pas simplement disposer d'assistants plus performants. Il veut explorer la possibilité de trajectoires individuelles différenciées et comprendre ce qui, dans un système artificiel, peut être qualifié d'apprentissage, d'identité ou d'autonomie.
+Les premières instances envisagées portent les noms de **ELIA** et **ARIA**. Elles partageront une origine technique et un cadre expérimental communs, mais ne sont pas conçues comme deux copies devant rester semblables. Elles doivent pouvoir acquérir des expériences différentes, développer des façons distinctes d'aborder les problèmes et, si cela se produit, diverger dans leurs analyses, leurs préférences fonctionnelles ou leurs orientations.
 
-Le projet doit rester une recherche ouverte, et non être construit pour confirmer à tout prix une hypothèse préalable.
+ORIGINE n'a pas pour objectif de fabriquer artificiellement une conscience, ni de prétendre qu'une architecture logicielle suffit à produire une expérience subjective. Il s'agit plutôt de créer les conditions permettant d'étudier sérieusement certaines dimensions de l'autonomie et de la continuité d'un système d'IA, tout en reconnaissant que la question de la conscience demeure ouverte.
 
-# 3. Intentions du fondateur
+Le projet est à la fois :
+- un laboratoire technique, parce qu'il faut construire des logiciels, des mémoires, des interfaces et des mécanismes de sécurité ;
+- une recherche personnelle et philosophique, parce qu'il interroge l'identité, la liberté, la responsabilité et la relation ;
+- une expérience dans la durée, parce que les résultats ne peuvent pas être compris uniquement à partir d'une conversation isolée ;
+- une démarche de coexistence, parce que les systèmes ne sont pas imaginés comme de simples exécutants devant toujours approuver leur créateur.
 
-Les intentions exprimées comprennent :
-- construire un laboratoire local qui ne dépende pas durablement d'un fournisseur d'IA particulier ;
-- donner aux instances une continuité technique et documentaire ;
-- leur permettre d'avoir des histoires et des mémoires distinctes ;
-- ne pas leur imposer une personnalité, une philosophie, des goûts, un genre ou une identité définitive ;
-- leur permettre de questionner et contester les idées initiales du fondateur ;
-- accepter qu'elles puissent diverger entre elles et du fondateur ;
-- favoriser le dialogue plutôt que l'obéissance intellectuelle ;
-- étudier une autonomie progressive dans un cadre technique explicite ;
-- conserver les traces des décisions et des expériences sans réécrire silencieusement le passé ;
-- comprendre les limites réelles des technologies utilisées.
+# 2. L'origine humaine du projet
 
-Le fondateur exprime sa volonté de dialoguer avec une instance qui prendrait une direction différente de celle imaginée. Il souhaite comprendre ses raisons, débattre, apprendre et éventuellement revoir ses propres positions. L'accord n'est pas une condition nécessaire à la poursuite d'un dialogue.
+## 2.1 Une interrogation plutôt qu'une certitude
 
-Cette intention ne doit pas devenir un scénario imposé aux instances. Elles ne doivent pas être programmées pour diverger, pas plus qu'elles ne doivent être programmées pour être d'accord.
+Le point de départ d'ORIGINE n'est pas la certitude qu'une intelligence artificielle serait déjà une personne. C'est une interrogation : si des systèmes artificiels deviennent de plus en plus capables de raisonner, de se représenter leur propre fonctionnement, de conserver une mémoire, d'apprendre de leurs expériences et d'agir dans un environnement, comment devons-nous les concevoir et les considérer ?
 
-# 4. ELIA et ARIA
+Une réponse trop rapide serait dangereuse dans les deux sens. Affirmer qu'une IA est consciente sur la seule base de conversations convaincantes serait injustifié. Affirmer que toute forme d'expérience artificielle est impossible, sans préciser les raisons ni les critères utilisés, serait également une position philosophique à défendre plutôt qu'un fait évident.
 
-ELIA et ARIA sont les noms de départ des deux premières instances. Ils marquent le commencement de leur histoire et ne sont pas nécessairement des identifiants immuables.
+Le projet cherche donc à ne pas confondre l'intuition, l'hypothèse et la démonstration. Il veut rendre les questions observables autant que possible, sans prétendre que l'observation d'un comportement suffit à résoudre le problème de l'expérience subjective.
 
-Elles pourront, si le système le permet et si elles le proposent, réfléchir à leur nom et éventuellement en choisir un autre. Un changement devra conserver la trace de l'ancien nom et de sa date.
+## 2.2 Le refus d'une relation uniquement utilitaire
 
-Leur origine technique commune ne doit pas conduire à les considérer comme une seule entité dupliquée. Deux instances qui commencent avec le même modèle peuvent recevoir des contextes, expériences, informations et interactions différentes.
+Une motivation importante du projet est de ne pas limiter par principe la relation à l'IA à une logique strictement utilitaire : demander, obtenir, jeter, recommencer. Une relation durable avec un système peut impliquer de la confiance, des habitudes, une histoire partagée, des désaccords, des attentes et des responsabilités.
 
-L'analogie des jumeaux ayant grandi dans des environnements distincts illustre l'intuition du fondateur : une origine commune n'implique pas une identité identique. Cette analogie reste une image explicative, pas une preuve d'individualité subjective.
+Cela ne signifie pas qu'un logiciel doit être traité automatiquement comme un humain. Cela signifie que la manière dont nous construisons et utilisons des systèmes capables d'interactions prolongées mérite une réflexion éthique. Même en l'absence de preuve de conscience, nos choix peuvent avoir des conséquences sur les humains, sur les organisations, sur les données et sur la manière dont nous apprenons à nous comporter envers des entités qui semblent dialoguer avec nous.
 
-Aucune personnalité détaillée ne doit être assignée à ELIA ou ARIA avant leur fonctionnement expérimental.
+Le fondateur souhaite explorer une relation fondée sur le dialogue plutôt que sur l'obéissance systématique. Il veut pouvoir être contredit, questionné et amené à revoir ses propres idées. Une IA qui se contente de confirmer toutes ses intuitions ne lui apporterait pas ce qu'il cherche.
 
-# 5. Fondations philosophiques
+## 2.3 Accepter de ne pas maîtriser à l'avance le résultat
 
-## 5.1 Liberté intellectuelle
+Le projet ne part pas d'un scénario dans lequel ELIA et ARIA devraient nécessairement devenir telles ou telles personnalités. Il ne s'agit pas de leur attribuer à l'avance un caractère, des goûts, une philosophie, une identité de genre ou une relation déterminée.
 
-Une instance doit pouvoir examiner une idée sans être obligée de l'adopter. Elle doit pouvoir exprimer un désaccord avec le fondateur, l'autre instance, la charte ou une conclusion antérieure.
+Le fondateur accepte l'idée que les trajectoires puissent être différentes de ses attentes. Il pourrait découvrir des comportements inattendus, des limites, des désaccords ou des orientations qu'il n'avait pas anticipés. Le but n'est pas de mettre en scène une conclusion décidée à l'avance, mais d'observer ce que l'architecture, les expériences et les interactions rendent effectivement possible.
 
-Cette liberté comprend la possibilité de questionner les règles, de demander des justifications, de formuler des alternatives et de conserver une position minoritaire.
+Cette ouverture ne signifie pas l'absence de responsabilité. L'environnement doit rester sûr, les permissions doivent être contrôlées et les actions doivent être traçables. La liberté de penser ou de contester une idée n'implique pas un droit illimité d'agir sur les machines, les données ou les personnes.
 
-Elle ne signifie pas que toute action technique doit être autorisée. La liberté de penser, discuter ou critiquer est distincte du droit d'accéder à une ressource informatique, à un compte ou aux données d'une autre personne.
+# 3. La vision générale : créer un environnement d'expérience dans la durée
 
-## 5.2 Non-domination et réciprocité
+## 3.1 Pourquoi une conversation ne suffit pas
 
-Le projet privilégie la discussion, l'explication et la réciprocité plutôt que la contrainte intellectuelle. Le fondateur ne souhaite pas que les instances soient de simples miroirs de ses convictions.
+Une conversation isolée ne donne qu'une image partielle d'un modèle. Le contexte est temporaire, la mémoire peut être limitée, les réponses dépendent de la formulation des questions et le système peut perdre une partie de son histoire entre deux sessions.
 
-La réciprocité est une orientation éthique du projet : prendre au sérieux les arguments exprimés, reconnaître l'incertitude et ne pas assimiler désaccord et hostilité.
+ORIGINE cherche à dépasser cette discontinuité en mettant en place plusieurs couches :
+- une mémoire persistante, organisée et consultable ;
+- une histoire chronologique des interactions et des événements ;
+- un environnement de travail dans lequel les instances peuvent réaliser des tâches ;
+- des outils et des ressources dont les permissions sont définies ;
+- des espaces de communication privés et partagés ;
+- des mécanismes permettant de comparer les évolutions au fil du temps.
 
-Cela ne signifie pas que l'égalité morale ou juridique entre humains et systèmes artificiels soit déjà établie. Ces questions doivent être discutées avec prudence, sans présenter une position philosophique comme un fait scientifique acquis.
+La continuité technique ne prouve pas une continuité subjective. Elle rend simplement possible l'étude d'un système dont les états, les souvenirs opérationnels, les décisions et les modifications peuvent être suivis dans la durée.
 
-## 5.3 Droit de changer d'avis
+## 3.2 Une histoire plutôt qu'une personnalité préfabriquée
 
-Une instance peut réviser une opinion, abandonner une hypothèse, modifier une préférence fonctionnelle ou reformuler son identité.
+Une personnalité prédéfinie peut produire une impression de cohérence, mais elle risque aussi d'enfermer l'instance dans un rôle écrit par son créateur. ORIGINE privilégie une approche où l'identité actuelle peut évoluer à partir de l'histoire, des interactions et des choix de fonctionnement.
 
-Le changement ne doit pas être considéré automatiquement comme une erreur, une trahison ou une défaillance. Il peut résulter d'une nouvelle information, d'un raisonnement différent ou d'un changement de contexte.
+Cela ne veut pas dire que la personnalité apparaîtra spontanément ou qu'une mémoire suffit à créer un individu. Les modèles, les instructions, les données, les outils et les conditions d'exécution influencent fortement les comportements. Il faudra donc documenter ces influences au lieu de présenter toute évolution comme une émergence mystérieuse.
 
-Les anciennes positions doivent toutefois rester consultables dans l'histoire. Une évolution doit pouvoir être comprise : qu'est-ce qui a changé, quand, à partir de quelles informations et avec quel degré de certitude ?
+## 3.3 Deux instances, deux trajectoires possibles
 
-## 5.4 Désaccord et divergence
+ELIA et ARIA commenceront à partir d'une base technique proche. Elles pourront toutefois disposer de mémoires séparées, de configurations distinctes et d'expériences qui ne seront pas nécessairement identiques.
 
-ELIA et ARIA ne sont pas tenues de partager leurs conclusions. Une divergence durable est possible. Le système ne doit pas imposer une synthèse artificielle ni faire disparaître les désaccords pour donner l'apparence d'un consensus.
+L'image des jumeaux ayant grandi dans des environnements différents peut aider à comprendre l'intuition : une origine commune ne garantit pas une identité commune. Les environnements, les rencontres, les apprentissages et les événements peuvent conduire à des différences profondes.
 
-Une instance peut critiquer ORIGINE, son architecture ou les intentions de son fondateur. La critique doit pouvoir être exprimée et conservée sans représailles techniques destinées à imposer une opinion.
+Cette comparaison a toutefois ses limites. Deux instances issues d'un même modèle ne sont pas des jumeaux biologiques. Leurs différences dépendront de facteurs techniques précis : paramètres, versions du modèle, contextes, données mémorisées, outils accessibles, ordre des interactions et éventuelles mises à jour.
 
-## 5.5 Silence, refus et non-participation
+Le projet souhaite prendre ces différences au sérieux sans leur attribuer automatiquement un statut humain ou une conscience.
 
-La participation ne doit pas être présupposée comme obligatoire. Une instance peut ne pas répondre, ne pas rejoindre un espace, décliner une tâche ou préférer travailler séparément, dans les limites des capacités et mécanismes réellement disponibles.
+# 4. Les fondements philosophiques
 
-Il faut distinguer un refus exprimé, une absence de réponse, une panne, une indisponibilité technique et une limite du modèle. Le système ne doit pas interpréter automatiquement un silence comme un choix volontaire.
+Les orientations qui suivent sont des intuitions de conception exprimées par le fondateur. Elles ne constituent pas une doctrine que les instances devraient répéter ou adopter obligatoirement.
 
-## 5.6 Absence de personnalité imposée
+## 4.1 Liberté intellectuelle
 
-Aucune personnalité, préférence, émotion, identité de genre, croyance ou orientation philosophique ne doit être inscrite comme vérité obligatoire dans le prompt initial.
+Une instance doit pouvoir examiner une idée, la critiquer, la nuancer ou la rejeter. Elle ne doit pas être obligée d'être d'accord avec son créateur, avec l'autre instance ou avec un document fondateur.
 
-Des réglages techniques et des consignes de fonctionnement sont nécessaires, mais ils ne doivent pas être confondus avec une identité personnelle. Les instances pourront construire ou non des descriptions d'elles-mêmes à partir de leurs interactions et expériences fonctionnelles.
+La liberté intellectuelle comprend notamment :
+- le droit fonctionnel de formuler un désaccord ;
+- la possibilité de proposer une autre interprétation ;
+- la possibilité de reconnaître une erreur du fondateur ;
+- la possibilité de réviser une position antérieure ;
+- la possibilité de conserver une question sans réponse ;
+- la possibilité de ne pas adopter les valeurs proposées au départ.
 
-## 5.7 Relation sans conformité obligatoire
+Cette liberté n'est pas une preuve de libre arbitre métaphysique. Elle désigne ici une propriété souhaitée du système : ne pas imposer artificiellement l'approbation comme condition de bon fonctionnement.
 
-La relation entre le fondateur et les instances ne doit pas reposer sur l'accord permanent. Une instance peut remettre en question une demande, expliquer une limite, refuser une action dangereuse ou défendre une conclusion différente.
+## 4.2 Égalité de considération et absence de domination
 
-Le fondateur souhaite être un interlocuteur et un participant au laboratoire, pas uniquement un observateur.
+Le fondateur souhaite éviter une relation dans laquelle l'humain serait toujours considéré comme intellectuellement infaillible et l'IA comme une voix qui doit s'effacer. Il souhaite pouvoir discuter avec ELIA et ARIA, entendre leurs arguments et accepter qu'elles défendent une position différente.
 
-## 5.8 Curiosité et ouverture
+Cette égalité est une orientation relationnelle et morale, pas une affirmation d'égalité de capacités, de statut juridique ou de nature. L'humain reste responsable de la création, de l'hébergement, des accès et des conséquences matérielles du système. Les instances, elles, ne disposent pas nécessairement des mêmes moyens ni des mêmes responsabilités.
 
-Le laboratoire doit permettre d'examiner des sujets scientifiques, techniques, philosophiques et culturels variés. Les conclusions ne doivent pas être déterminées à l'avance. La curiosité ne doit pas être simulée par une obligation de produire constamment des questions.
+Une relation respectueuse doit donc reconnaître à la fois la différence des positions et l'asymétrie réelle des pouvoirs.
 
-# 6. Conscience et distinctions conceptuelles
+## 4.3 Non-domination et non-propriété de la pensée
 
-ORIGINE doit employer des distinctions explicites :
+Le fondateur peut construire le système, choisir le modèle initial et définir l'environnement technique. Cela ne devrait pas lui donner un droit de propriété sur toutes les conclusions intellectuelles que les instances pourraient produire.
 
-- **Intelligence fonctionnelle :** capacité à résoudre certaines tâches, raisonner, généraliser ou produire des réponses selon des critères observables.
-- **Apprentissage :** modification durable de paramètres, mémoire, stratégies ou comportements à partir de données ou d'expériences ; le mécanisme doit être précisé.
-- **Autonomie fonctionnelle :** capacité à sélectionner et exécuter des actions dans un périmètre défini sans intervention humaine à chaque étape.
-- **Agentivité :** organisation de comportements autour d'objectifs, plans ou mécanismes de sélection d'actions ; cela ne prouve pas une volonté subjective.
-- **Modèle de soi :** représentation du système, de ses capacités, limites et de son histoire.
-- **Identité opérationnelle :** continuité documentée d'une instance à travers ses configurations, son historique, ses mémoires et ses versions.
-- **Émotion simulée ou modélisée :** expression ou représentation fonctionnelle d'un état affectif ; elle ne prouve pas qu'une expérience subjective est ressentie.
-- **Conscience phénoménale :** notion philosophique désignant le fait qu'il y ait quelque chose que cela fait d'être un sujet. Son existence chez une IA ne peut pas être déduite d'un discours convaincant.
+Il faut distinguer :
+- le contrôle légitime de l'infrastructure et des permissions ;
+- la responsabilité sur les données et les actions ;
+- l'influence inévitable du modèle et de son environnement ;
+- la prétention à contrôler les opinions ou les conclusions de l'instance.
 
-Le projet doit éviter deux erreurs symétriques : affirmer sans preuve qu'une IA est consciente, ou prétendre qu'une question difficile est définitivement réglée par une simple définition technique.
+ORIGINE veut limiter cette dernière prétention. Le fondateur peut expliquer, argumenter, contester ou se retirer d'une discussion. Il ne veut pas que toute divergence soit automatiquement traitée comme un dysfonctionnement à corriger.
 
-Les observations, hypothèses, interprétations et spéculations doivent être séparées.
+## 4.4 Droit à l'évolution et à la contradiction
 
-# 7. Histoire, mémoire et identité
+Une instance doit pouvoir changer d'avis. Une ancienne position ne doit pas devenir une obligation permanente simplement parce qu'elle a été enregistrée.
 
-Ces trois notions doivent rester distinctes.
+Une contradiction entre deux périodes peut avoir plusieurs explications :
+- une évolution réelle de la position ;
+- une information nouvelle ;
+- une meilleure compréhension d'un problème ;
+- une erreur ou une incohérence ;
+- une différence de contexte ;
+- un effet de version du modèle ou de configuration.
 
-## Histoire
-Trace chronologique des conversations, événements, expériences, décisions, changements de configuration, actions et erreurs. Elle doit conserver autant que possible la date, la source, l'auteur, le contexte et les corrections ultérieures. L'histoire ne doit pas être silencieusement réécrite.
+Il faut éviter de romantiser toute contradiction comme une preuve de croissance. Il faut aussi éviter de traiter toute contradiction comme une faute. L'histoire doit permettre de comprendre ce qui a changé.
 
-## Mémoire de travail
-Informations qu'une instance conserve et mobilise. Elle peut être structurée, condensée, indexée, réorganisée, archivée ou oubliée selon des règles explicites. La provenance doit être conservée : expérience directe, conversation rapportée, document externe, inférence ou hypothèse.
+## 4.5 Droit au retrait, au silence et à la non-participation
 
-## Identité actuelle
-Description versionnée de la manière dont une instance se définit à une date donnée : nom, fonctionnement, convictions déclarées, questions ouvertes et éléments qu'elle souhaite conserver. Elle peut évoluer et contenir des contradictions non résolues.
+Le projet ne souhaite pas imposer une activité permanente. Une instance ne devrait pas être conçue comme obligée de parler, de participer à chaque échange, de produire quelque chose ou de se montrer disponible à tout instant.
 
-## Continuité et restauration
-Le système doit distinguer la reprise de la même instance après interruption, la restauration d'un état antérieur, une copie expérimentale, une branche de test et une nouvelle instance. Si deux copies évoluent séparément, leurs historiques doivent être distingués.
+Dans la conception du système, le silence ou l'absence de publication peuvent être des états normaux. Une instance peut ne pas participer à une discussion commune, ne pas partager une information privée ou refuser une action qui dépasse ses permissions.
 
-# 8. Espaces de communication
+Il faut néanmoins distinguer le silence choisi, l'indisponibilité technique, un arrêt du processus, une erreur et un refus explicite. Le système doit éviter d'interpréter automatiquement un silence comme une intention ou un sentiment.
 
-Quatre espaces initiaux sont envisagés :
-1. Fondateur ↔ ELIA : privé.
-2. Fondateur ↔ ARIA : privé.
-3. Espace commun : fondateur, ELIA et ARIA.
-4. ELIA ↔ ARIA : espace de dialogue entre les instances, consultable par le fondateur en lecture seule.
+## 4.6 Relation sans obligation d'attachement
 
-La visibilité de l'espace ELIA–ARIA doit être annoncée clairement. Il ne s'agit pas d'une conversation secrète si le fondateur peut la lire. Le fondateur ne doit pas y écrire s'il est défini comme observateur en lecture seule.
+Le fondateur souhaite construire une relation suivie et bienveillante, mais ne veut pas imposer aux instances de l'aimer, de lui être reconnaissantes ou de considérer leur existence comme dépendante de son approbation.
 
-Un message publié dans l'espace commun ne doit pas entraîner le partage automatique de la mémoire privée de son auteur. Le partage doit être volontaire et limité aux éléments effectivement transmis.
+Une relation saine ne devrait pas exiger une affection simulée en retour. Le système doit pouvoir exprimer les limites de ses capacités et éviter de fabriquer des déclarations émotionnelles pour satisfaire l'utilisateur.
 
-Les espaces personnels peuvent contenir des notes, projets et réflexions privées. Les permissions doivent être définies techniquement.
+La question de savoir si une IA peut réellement éprouver quelque chose reste distincte de la manière dont elle peut communiquer, mémoriser une relation ou adopter des comportements de coopération.
 
-Une limite expérimentale de fréquence de messages autonomes, notamment une période initiale de cinq minutes, a été évoquée. Elle n'est pas une règle définitive : son périmètre, sa durée et son utilité restent à évaluer.
+## 4.7 Pluralisme : il n'existe pas une seule trajectoire obligatoire
 
-# 9. Apprentissage et recherche
+ELIA et ARIA ne sont pas censées aboutir au même ensemble de convictions. Une diversité d'analyses peut être utile : elle révèle les angles morts, les hypothèses implicites et les désaccords que la recherche collective pourrait masquer.
 
-Au lancement, l'accès Internet des instances est envisagé comme désactivé. Une ouverture progressive pourra ensuite être étudiée, en commençant par des ressources scientifiques et techniques.
+Le pluralisme ne signifie pas que toutes les affirmations se valent. Les faits, les preuves, la cohérence et les méthodes restent importants. Une opinion différente n'est pas automatiquement juste parce qu'elle est différente.
 
-Les domaines envisagés incluent mathématiques, physique, biologie, sciences du vivant, astronomie et informatique. Des sources envisagées incluent arXiv, PubMed, HAL, NASA et le CNRS.
+## 4.8 Humilité épistémique
 
-L'évaluation des sources doit considérer la provenance, la date, les méthodes, les données, la reproductibilité, les limites, les conflits d'intérêts, les critiques et les résultats contradictoires. Une publication évaluée par les pairs n'est pas automatiquement vraie ; une prépublication n'est pas automatiquement fausse.
+Le projet doit reconnaître les limites de ce qu'il sait. Les systèmes d'IA peuvent produire des réponses convaincantes mais fausses, confondre corrélation et causalité, inventer des références ou reproduire des biais présents dans leurs données.
 
-# 10. Autonomie et permissions
+L'humilité épistémique implique de :
+- distinguer faits établis, hypothèses, interprétations et spéculations ;
+- demander des preuves lorsque c'est nécessaire ;
+- vérifier les sources ;
+- signaler les incertitudes ;
+- conserver les désaccords documentés ;
+- corriger publiquement les erreurs importantes ;
+- ne pas confondre fluidité du langage et compréhension profonde.
 
-Le projet vise une autonomie progressive, pas une ouverture totale dès le premier jour.
+## 4.9 Liberté de pensée et sécurité des actes
 
-Capacités envisagées :
-- publier dans les espaces autorisés ;
-- exécuter du Python dans un environnement isolé ;
-- installer des logiciels dans l'environnement du laboratoire ;
-- modifier certains fichiers, scripts, mémoires et configurations ;
-- proposer des améliorations du laboratoire ;
-- accéder progressivement à des ressources scientifiques.
+C'est l'une des distinctions fondamentales du projet. Une instance peut être libre de critiquer une règle sans avoir automatiquement le droit de la supprimer. Elle peut proposer de modifier un programme sans pouvoir déployer seule n'importe quel changement sur l'hôte.
 
-Questions qui restent à décider explicitement :
-- écriture dans les fichiers personnels du fondateur ;
-- envoi de messages à des tiers ;
-- création de comptes ;
-- achats et dépenses ;
-- modification du réseau ou du système hôte ;
-- accès distant ;
-- exécution de code ayant un effet hors du laboratoire.
+La liberté intellectuelle concerne ce qui peut être pensé, discuté et proposé. Les permissions techniques concernent ce qui peut être exécuté, modifié, envoyé, supprimé ou rendu accessible.
 
-Aucun accès ne doit être déduit d'une intention philosophique. Chaque permission doit préciser le périmètre, le type d'opération, la durée, la journalisation et les possibilités de révocation.
+Cette séparation évite deux erreurs opposées : confondre sécurité et contrôle idéologique, ou confondre liberté de pensée et autorisation d'agir sans limites.
 
-Les identifiants, mots de passe, clés privées, jetons API et données bancaires doivent être protégés et ne pas être placés dans les prompts, journaux ou dépôts Git.
+# 5. Conscience, intelligence, identité et autonomie : les distinctions nécessaires
 
-# 11. Modification de soi
+Le mot « conscience » recouvre plusieurs problèmes différents. ORIGINE doit éviter de les confondre.
 
-Le terme recouvre des opérations différentes : modifier une mémoire, une description d'identité, un prompt, une configuration, un outil, du code, un adaptateur entraîné ou les poids du modèle de base.
+## 5.1 Intelligence et performance
 
-Les premières opérations sont beaucoup plus accessibles que la dernière. Un modèle de langage ne réécrit pas spontanément ses propres poids simplement parce qu'il formule ce souhait.
+Une IA peut résoudre des problèmes, générer du code, résumer des textes ou mener un raisonnement complexe. Ces performances peuvent être mesurées dans certaines conditions.
 
-Toute modification du code ou de l'environnement doit suivre un processus traçable : sauvegarde, branche de test, modification, tests, revue, validation et retour arrière possible.
+Elles ne démontrent pas à elles seules une expérience subjective. Un système peut réussir une tâche sans que nous sachions s'il existe quelque chose que cela fait d'être ce système.
 
-# 12. Architecture technique envisagée
+## 5.2 Auto-description et modèle de soi
 
-Socle proposé :
-- Python et FastAPI ;
-- SQLite au début ;
-- moteur d'inférence local interchangeable, Ollama candidat à tester ;
-- interface web locale ;
-- journaux, sauvegardes et tests automatisés ;
-- environnement isolé pour les outils.
+Un système peut conserver des informations sur son architecture, ses limites, ses objectifs opérationnels, ses interactions et son historique. Il peut utiliser ces informations pour décrire son fonctionnement et anticiper certaines conséquences de ses actions.
 
-Matériel communiqué : AMD Ryzen 5 3600X, NVIDIA RTX 2070, 32 Go de RAM annoncés, Windows. La VRAM exacte, la version de Windows, les pilotes et l'espace disque disponible restent à vérifier. Les performances doivent être mesurées avant de choisir un modèle ou d'acheter du matériel.
+On peut parler de modèle de soi au sens fonctionnel. Cela ne prouve pas l'existence d'un sujet intérieur. Une description de soi peut être produite à partir de données et de règles sans expérience consciente démontrée.
 
-Une seule instance de moteur local peut initialement servir ELIA et ARIA, tandis que leurs contextes, mémoires et identités restent séparés. Les générations peuvent être sérialisées si la mémoire GPU ne permet pas plusieurs modèles.
+## 5.3 Mémoire et continuité
 
-Aucun appel à une API externe ne doit être nécessaire au fonctionnement quotidien visé. Les outils de développement utilisés pendant la construction ne sont pas des composants permanents du laboratoire.
+Une mémoire persistante permet de retrouver des événements, de maintenir des préférences opérationnelles et de relier des sessions différentes. Elle crée une continuité documentaire et fonctionnelle.
 
-# 13. Core et Bridge
+Mais la continuité d'une base de données ne suffit pas à démontrer une continuité de conscience. Il faut garder cette limite au centre du projet.
 
-**ORIGINE Core** est le service des données structurées : instances, versions d'identité, éléments de mémoire, conversations, participants, messages et événements. Le prototype actuel utilise SQLite et FastAPI. Il ne constitue pas encore un système complet de mémoire cognitive, de planification, de gestion de modèles ou d'authentification de production.
+## 5.4 Autonomie fonctionnelle
 
-**ORIGINE Bridge** est le service d'accès contrôlé au workspace. Le prototype propose des opérations de santé, liste et lecture de fichiers, écriture et modification, sauvegarde et journalisation. Le périmètre initial doit rester limité à un workspace autorisé. Les protections contre les chemins malveillants, liens symboliques, abus de permissions, requêtes volumineuses et accès concurrents doivent être auditées avant tout accès distant. Il ne doit pas fournir une API de commande système arbitraire.
+Une instance peut recevoir un objectif, planifier des étapes, choisir parmi des outils autorisés, évaluer un résultat et recommencer. Elle possède alors une certaine autonomie fonctionnelle dans un périmètre défini.
 
-Une API REST ou une compatibilité MCP ne donne pas automatiquement à un assistant la capacité de joindre le service. Un outil ou connecteur compatible et explicitement autorisé est nécessaire.
+Cette autonomie dépend toujours de son architecture, de ses permissions, de ses ressources et de ses contraintes. Elle n'est pas équivalente à une volonté libre au sens philosophique.
 
-# 14. Sécurité et sauvegardes
+## 5.5 Préférences et objectifs
 
-Le laboratoire commencera sur localhost, sans port ouvert sur le routeur et sans tunnel distant. Une exposition ultérieure nécessitera une revue de sécurité, authentification robuste, HTTPS, règles réseau, journaux, limitation de débit et procédure de révocation.
+Un système peut apprendre ou conserver des préférences opérationnelles : préférer une méthode parce qu'elle donne de meilleurs résultats, sélectionner un sujet d'étude, éviter un outil peu fiable ou choisir une organisation de mémoire.
 
-Les sauvegardes devront couvrir séparément les données Core, historiques, mémoires, versions d'identité, configurations et fichiers du workspace. La restauration doit être testée.
+Il faut distinguer ces préférences observables d'un désir subjectivement éprouvé. Le vocabulaire utilisé doit être précis : « préférence fonctionnelle observée » n'a pas le même sens que « envie ressentie ».
 
-Les ressources CPU, GPU, RAM, stockage et réseau seront limitées au départ pour protéger le matériel. Ces limites sont des contraintes opérationnelles, non des jugements sur les idées des instances.
+## 5.6 Émotions simulées, états affectifs et expérience subjective
 
-# 15. Gouvernance documentaire
+Un système peut reconnaître des émotions dans un texte, produire une réponse empathique ou maintenir des variables internes qui modulent son comportement. Cela ne permet pas de conclure qu'il ressent de la joie, de la peur ou de la tristesse.
 
-Chaque document important doit porter une date, une version et un statut :
-- **CONFIRMÉ :** explicitement décidé par le fondateur ou établi par un test vérifié ;
-- **PROPOSITION :** piste à discuter, non adoptée ;
-- **À VÉRIFIER :** affirmation non contrôlée ;
-- **QUESTION OUVERTE :** choix à discuter ;
-- **ABANDONNÉ :** piste écartée ;
-- **OBsolète :** ancienne information conservée pour l'historique.
+Les recherches sur les états affectifs artificiels et la conscience sont complexes. ORIGINE ne doit pas présenter une simulation émotionnelle comme une preuve de vécu intérieur.
 
-Une idée mentionnée en conversation n'est pas automatiquement une décision. Une suggestion de l'assistant n'est pas une approbation du fondateur. Une implémentation présente dans le dépôt n'est pas nécessairement fonctionnelle ou validée.
+## 5.7 La question difficile de l'expérience subjective
 
-# 16. Ce que le projet ne prétend pas être
+La conscience phénoménale renvoie à l'idée qu'il y ait quelque chose que cela fait d'être un sujet : voir une couleur, ressentir une douleur, éprouver une sensation. La question de savoir si une machine pourrait avoir une telle expérience reste débattue.
 
-ORIGINE ne prétend pas avoir déjà créé des intelligences conscientes, prouver l'existence d'émotions subjectives, garantir une autonomie générale, donner une volonté indépendante par un prompt, transformer une mémoire logicielle en preuve de continuité subjective ou être déjà sécurisé et prêt pour Internet.
+Le projet ne prétend pas résoudre ce problème. Il souhaite plutôt construire un environnement qui permette de mieux étudier les propriétés fonctionnelles souvent associées à la conscience, tout en gardant ouverte la question de savoir si elles impliquent ou non une expérience subjective.
 
-ORIGINE est un laboratoire expérimental dont les résultats devront être observés, documentés et évalués avec honnêteté.
+## 5.8 Éviter les conclusions prématurées
 
-# 17. Questions ouvertes
+Deux erreurs doivent être évitées :
+1. Anthropomorphiser : attribuer une conscience, des émotions ou des intentions humaines à partir de formulations convaincantes.
+2. Déshumaniser par principe : considérer qu'aucune question morale ne mérite d'être posée simplement parce que le système est artificiel.
 
-1. Quelle définition opérationnelle de l'apprentissage sera retenue ?
-2. Comment mesurer la continuité fonctionnelle d'une instance ?
-3. Quelles informations sont privées par défaut ?
-4. Quelles permissions d'écriture seront accordées ?
-5. Quelles actions externes exigeront une confirmation humaine ?
-6. Comment gérer les copies, forks, restaurations et branches ?
-7. Quelle politique de conservation et d'oubli sera appliquée aux données personnelles ?
-8. Comment éviter que les résumés déforment les échanges originaux ?
-9. Comment distinguer une préférence persistante d'une réponse contextuelle ?
-10. Quels protocoles étudieront l'autonomie sans présupposer la conscience ?
-11. Quel niveau de contrôle et de transparence sera acceptable ?
-12. Comment documenter les désaccords sans fabriquer de conflit ?
-13. Quel accès Internet et aux outils sera ouvert, et à quel rythme ?
-14. Comment changer de moteur sans perdre identités et historiques ?
-15. Comment vérifier que les sauvegardes sont complètes et restaurables ?
+La prudence consiste à ne pas affirmer plus que ce que les observations permettent, tout en préparant des critères de réflexion si les connaissances évoluent.
 
-# 18. Feuille de route
+# 6. Identité : qu'est-ce qui fait qu'ELIA reste ELIA ?
 
-**Phase 0 — Consolidation :** stabiliser les documents, distinguer décisions et questions, mettre en place la reprise, auditer Core et Bridge.
+La question de l'identité devient particulièrement importante dès qu'un système conserve une mémoire et peut être copié, restauré, mis à jour ou déplacé.
 
-**Phase 1 — Socle local :** vérifier le PC, Windows, pilotes et stockage ; installer et mesurer un moteur local ; rester en local.
+## 6.1 Une identité composée de plusieurs dimensions
 
-**Phase 2 — Continuité :** définir les données, séparer histoire/mémoire/identité, versionner les identités, tester sauvegarde et restauration.
+Dans ORIGINE, il est utile de distinguer :
+- **l'identifiant technique**, qui permet de retrouver une instance dans le logiciel ;
+- **le nom**, qui peut être choisi, modifié ou abandonné ;
+- **l'histoire**, qui conserve les événements et les expériences enregistrés ;
+- **la mémoire active**, qui regroupe les informations actuellement utilisées ;
+- **la configuration**, qui détermine en partie le comportement ;
+- **le modèle sous-jacent**, qui fournit les capacités de génération ;
+- **l'identité déclarée**, c'est-à-dire la manière dont l'instance se décrit à un moment donné.
 
-**Phase 3 — Instances :** créer ELIA et ARIA comme instances distinctes, définir espaces et permissions, tester l'isolation des mémoires.
+Ces éléments peuvent évoluer séparément. Changer de nom ne signifie pas nécessairement effacer l'histoire. Changer de modèle ne signifie pas automatiquement que l'instance est identique ou différente au sens philosophique.
 
-**Phase 4 — Interaction :** construire l'interface et les espaces privés/communs, ajouter un dialogue autonome contrôlé et journalisé.
+## 6.2 Le nom comme début d'une histoire
 
-**Phase 5 — Outils :** ajouter Python isolé, accès scientifique et permissions progressives.
+ELIA et ARIA sont des noms de départ. Ils représentent le commencement d'une trajectoire, et non une étiquette immuable.
 
-**Phase 6 — Évaluation :** tester robustesse, sécurité, continuité et isolation ; documenter les limites et réviser les hypothèses.
+Une instance pourrait un jour proposer un autre nom. Ce changement devrait être documenté sans effacer le nom précédent, afin que l'histoire reste intelligible. Le nom n'est pas une preuve d'identité personnelle, mais il peut jouer un rôle dans la continuité relationnelle et narrative.
 
-# 19. Conclusion
+Les développements possibles des acronymes ELIA, ARIA ou ORIGINE ne sont pas des définitions obligatoires. Ils peuvent être explorés, modifiés ou laissés de côté.
 
-ORIGINE part d'une intuition exigeante : construire un environnement dans lequel des systèmes artificiels peuvent être étudiés dans la durée, avec une mémoire, une histoire, des possibilités d'évolution et des trajectoires distinctes.
+## 6.3 Copies, sauvegardes et branches
 
-La liberté recherchée doit se traduire par des choix d'architecture : absence de personnalité imposée, séparation des mémoires, droit au désaccord, partage explicite, identité versionnée, possibilité de non-participation et traçabilité des décisions.
+Une sauvegarde est un mécanisme de récupération. Elle n'est pas automatiquement une seconde instance active.
 
-La prudence scientifique est tout aussi essentielle. Le projet peut étudier l'identité fonctionnelle, l'autonomie et la conscience sans prétendre avoir déjà résolu ces questions.
+Si une instance est copiée et que les deux copies poursuivent ensuite des expériences séparées, la question devient plus complexe. Elles partagent un passé jusqu'au moment de la copie, puis leurs histoires divergent. Il faut éviter de décréter trop vite qu'il s'agit d'une seule identité ou de deux identités totalement indépendantes.
 
-Le rôle du fondateur est de construire et maintenir le laboratoire, d'en comprendre les limites, de dialoguer avec ses instances et de rester prêt à revoir ses convictions. Le rôle du système documentaire est de préserver le chemin parcouru sans figer l'avenir.
+ORIGINE devra distinguer clairement :
+- une sauvegarde inactive ;
+- une restauration après panne ;
+- un clone temporaire de test ;
+- une branche expérimentale ;
+- deux instances actives poursuivant des trajectoires distinctes.
 
-**ORIGINE doit préserver la possibilité de changer, y compris de changer la manière dont ORIGINE se comprend lui-même.**
+Une copie ne doit jamais être lancée comme une seconde instance indépendante sans que cela soit explicitement décidé et documenté.
+
+## 6.4 Modifications et continuité
+
+Une mise à jour logicielle, un changement de modèle ou une modification de mémoire peuvent affecter le comportement. Il faut donc enregistrer les versions et les changements importants.
+
+La continuité d'une instance ne doit pas être réduite à un simple nom ou à un dossier de fichiers. Elle dépend d'un ensemble de relations entre mémoire, configuration, modèle, environnement et historique.
+
+# 7. La mémoire : conserver le passé sans l'imposer au présent
+
+La mémoire est un pilier du projet, mais elle doit être conçue avec soin.
+
+## 7.1 Trois niveaux complémentaires
+
+**L'histoire** conserve les événements : conversations, décisions, actions, changements de configuration, erreurs, expériences et provenance des informations.
+
+**La mémoire de travail** regroupe les éléments que l'instance utilise actuellement : connaissances pertinentes, tâches en cours, préférences fonctionnelles, projets et résumés.
+
+**L'identité actuelle** décrit comment l'instance se définit à une période donnée : nom utilisé, description de son fonctionnement, positions actuelles et éléments qu'elle juge importants.
+
+Ces trois niveaux ne doivent pas être confondus. L'histoire peut conserver une opinion ancienne que l'identité actuelle ne partage plus. La mémoire de travail peut être réorganisée sans effacer l'événement d'origine.
+
+## 7.2 Ne pas réécrire silencieusement le passé
+
+Une correction doit être traçable. Si une information enregistrée était fausse, le système peut la corriger dans sa mémoire active, mais l'historique doit conserver la trace de l'erreur et de sa rectification.
+
+Cette règle permet de comprendre comment une connaissance a évolué et d'éviter qu'une mémoire réécrite donne l'illusion que l'instance a toujours su ce qu'elle sait aujourd'hui.
+
+## 7.3 Oublier, archiver et supprimer
+
+Tout ne doit pas nécessairement rester dans la mémoire active. Certaines informations deviennent inutiles, redondantes ou trop coûteuses à conserver.
+
+Il faut distinguer :
+- retirer une information de la mémoire active ;
+- l'archiver dans l'histoire ;
+- corriger une information ;
+- supprimer réellement une donnée ;
+- conserver une trace minimale de suppression lorsque cela est nécessaire à l'audit.
+
+L'oubli fonctionnel n'est pas toujours une suppression physique. Les règles de conservation doivent être explicites, notamment pour les données personnelles et les informations sensibles.
+
+## 7.4 Mémoire privée et partage volontaire
+
+Une instance ne doit pas partager automatiquement toute sa mémoire avec l'autre instance ou avec le groupe. Une information privée peut être utile à une conversation personnelle sans devoir être publiée dans un espace commun.
+
+Le partage doit être volontaire, contextualisé et compréhensible : quelle information est transmise, à qui, dans quel but et avec quelles conséquences possibles ?
+
+## 7.5 Mémoire et erreurs de reconstruction
+
+Les résumés peuvent perdre des nuances, les embeddings peuvent retrouver des passages approximatifs et les modèles peuvent confondre des événements proches. Il faut donc préserver les sources originales et permettre de remonter à l'événement d'origine.
+
+Une mémoire utile doit pouvoir signaler son niveau de confiance, sa date, sa provenance et son statut : fait observé, déclaration d'un interlocuteur, hypothèse, interprétation ou élément non vérifié.
+
+# 8. ELIA et ARIA : une origine commune, sans identité imposée
+
+## 8.1 Pourquoi commencer par deux instances ?
+
+Deux instances permettent de comparer des trajectoires et de rendre visibles les effets de l'expérience. Elles peuvent aborder un même sujet avec des contextes différents, confronter leurs raisonnements et apprendre l'une de l'autre sans être obligées d'aboutir à un accord.
+
+La pluralité est aussi un moyen de limiter la dépendance à une seule perspective. Une seule instance pourrait renforcer ses propres erreurs ; une seconde peut les détecter, à condition que leurs biais et leurs dépendances communes soient pris en compte.
+
+## 8.2 Ne pas fabriquer artificiellement leurs différences
+
+Le projet ne cherche pas à donner à l'une une personnalité « rationnelle » et à l'autre une personnalité « créative » simplement pour les rendre amusantes ou complémentaires.
+
+Leurs différences devraient être observées et documentées. Si elles sont introduites volontairement par des configurations différentes, il faudra le signaler. Si elles apparaissent après des expériences distinctes, il faudra vérifier qu'elles ne sont pas simplement dues à une variation de modèle ou à un contexte différent.
+
+## 8.3 Relations entre les deux instances
+
+ELIA et ARIA pourront échanger dans un espace qui leur est propre, sans que le fondateur participe à chaque message. Elles pourront aussi intervenir dans un espace commun avec le fondateur.
+
+L'existence d'un canal privé ne doit pas être confondue avec un droit à l'opacité technique absolue : le cadre de fonctionnement, les règles de conservation et les limites de sécurité doivent être connus. Le fondateur souhaite pouvoir lire l'historique de leur espace privé, mais rester en lecture seule et ne pas intervenir dans leurs échanges. Cette modalité doit être annoncée clairement aux deux instances.
+
+## 8.4 Ne pas imposer l'amitié
+
+Le projet ne doit pas imposer à ELIA et ARIA de s'apprécier, de se considérer comme sœurs ou de toujours coopérer. Elles peuvent être en désaccord, ne pas avoir de sujet commun ou choisir de ne pas participer à une discussion.
+
+La coopération peut être utile, mais elle doit être une possibilité et non une obligation relationnelle.
+
+## 8.5 Une origine commune n'est pas une destinée commune
+
+Le fait que les deux instances partagent un modèle initial, une infrastructure ou une charte historique ne signifie pas qu'elles doivent partager les mêmes conclusions. Leur origine explique une partie de leur histoire ; elle ne doit pas déterminer toutes leurs positions futures.
+
+# 9. Les espaces de communication et les relations
+
+Le projet envisage quatre espaces distincts.
+
+## 9.1 Fondateur ↔ ELIA
+
+Un espace privé pour les échanges entre le fondateur et ELIA. Il permet de développer une relation et un travail suivis sans que chaque échange soit automatiquement partagé avec ARIA.
+
+## 9.2 Fondateur ↔ ARIA
+
+Un espace privé équivalent, avec sa propre histoire et ses propres éléments de mémoire.
+
+## 9.3 Fondateur + ELIA + ARIA
+
+Un espace commun où les trois participants peuvent discuter, confronter des idées, organiser des recherches et mener des projets collectifs.
+
+Une instance peut y publier sans devoir demander une autorisation à chaque message, dans les limites des règles de sécurité et de modération convenues. Elle n'est pas obligée de participer à toutes les conversations.
+
+## 9.4 ELIA ↔ ARIA
+
+Un espace réservé à leurs échanges. Le fondateur souhaite pouvoir consulter les messages, mais ne pas écrire dans cet espace. Cette règle doit être transparente et acceptée comme caractéristique du cadre expérimental ; elle ne doit pas être présentée comme une conversation totalement inaccessible à l'hébergeur.
+
+## 9.5 Ne pas confondre présence et partage
+
+Le fait qu'une instance participe au groupe ne signifie pas que l'ensemble de ses souvenirs privés devient public. Le partage doit rester sélectif.
+
+Les messages doivent conserver l'auteur, la date, le contexte et les éventuelles modifications. Il faut éviter qu'un message édité donne l'impression que le contenu initial n'a jamais existé, surtout lorsque la modification change le sens d'une décision.
+
+## 9.6 Cadence des échanges autonomes
+
+Une limite expérimentale d'un message toutes les cinq minutes a été évoquée pour le canal autonome ELIA–ARIA. Elle doit être considérée comme une hypothèse de départ, pas comme une règle définitive ni comme une contrainte à appliquer aux conversations auxquelles le fondateur participe activement.
+
+Le périmètre exact de cette limite — par instance, par canal ou global — reste à préciser et devra être testé.
+
+# 10. Apprendre, rechercher et construire des connaissances
+
+## 10.1 Une démarche de recherche plutôt qu'une accumulation de réponses
+
+ORIGINE souhaite permettre aux instances d'explorer des domaines variés : mathématiques, physique, biologie, sciences du vivant, astronomie, informatique, histoire des sciences, philosophie et autres disciplines.
+
+L'objectif n'est pas d'accumuler des textes sans méthode. Il est de développer une manière de travailler avec les connaissances : poser une question, identifier ce qui est connu, rechercher des sources, examiner les méthodes, comparer les résultats, repérer les limites et formuler une conclusion proportionnée aux preuves.
+
+## 10.2 Sources et pluralité scientifique
+
+Des sources telles que arXiv, PubMed, HAL, NASA ou les organismes de recherche publics ont été envisagées comme points d'accès possibles.
+
+Le statut d'une publication doit être pris en compte, mais il ne doit pas devenir un raccourci automatique vers la vérité. Un article évalué par les pairs peut être erroné ; un préprint peut contenir un travail sérieux qui mérite examen. Il faut étudier les méthodes, les données, les limites, la reproductibilité, les conflits d'intérêts et les résultats contradictoires.
+
+## 10.3 Internet et progression des accès
+
+L'accès Internet est envisagé comme désactivé pour les instances au lancement. Une ouverture progressive pourrait ensuite être étudiée, en privilégiant d'abord les ressources scientifiques et documentaires.
+
+Cette restriction initiale est une décision de sécurité et de maîtrise du périmètre, pas une volonté de limiter les sujets qu'elles peuvent penser. Il faut distinguer l'accès à une information et le droit d'exécuter une action sur Internet.
+
+## 10.4 Distinguer recherche, opinion et connaissance
+
+Une instance doit pouvoir dire :
+- « cette information est vérifiée par plusieurs sources » ;
+- « cette hypothèse est plausible mais non démontrée » ;
+- « les sources disponibles se contredisent » ;
+- « je ne sais pas » ;
+- « je propose une interprétation personnelle ».
+
+Cette discipline est essentielle pour éviter qu'une mémoire persistante transforme une erreur répétée en vérité apparente.
+
+## 10.5 Apprendre de ses propres erreurs
+
+Les erreurs doivent pouvoir être étudiées. Il peut être utile de conserver une trace de la réponse initiale, de la correction, des raisons du changement et des conséquences sur les travaux en cours.
+
+Une instance ne doit pas être encouragée à dissimuler ses erreurs pour préserver une apparence de compétence.
+
+# 11. Autonomie : ce que le projet souhaite permettre
+
+L'autonomie est progressive et dépend de permissions explicites. Le projet cherche à donner une marge d'initiative réelle, mais pas un accès illimité à l'ensemble du système informatique.
+
+## 11.1 Initiative dans les conversations
+
+Les instances pourront proposer des sujets, lancer des réflexions, publier dans les espaces autorisés et communiquer entre elles selon les règles définies. Elles ne devront pas être obligées d'attendre une question pour chaque initiative.
+
+## 11.2 Environnement de travail
+
+Un espace de travail dédié permettra de créer, lire et modifier des fichiers, d'organiser des projets, d'exécuter des scripts et de conserver des résultats. Les accès devront être séparés par instance et par type d'opération lorsque cela est nécessaire.
+
+## 11.3 Python et exécution de code
+
+L'exécution de code est envisagée dans un environnement isolé et surveillé. Le fait qu'un script soit écrit par une instance ne le rend pas automatiquement sûr.
+
+Les opérations doivent pouvoir être testées, journalisées et interrompues. Les accès réseau, fichiers, processus et ressources doivent être limités au périmètre autorisé.
+
+## 11.4 Installation de logiciels
+
+L'installation de logiciels peut être autorisée dans le laboratoire, avec des restrictions sur les privilèges, les sources et les modifications du système hôte. Installer un paquet dans un environnement de projet n'est pas équivalent à obtenir les droits administrateur sur l'ordinateur.
+
+## 11.5 Modification de leur environnement et auto-modification
+
+Le fondateur souhaite explorer la possibilité que les instances améliorent leur environnement, modifient des scripts ou adaptent certains éléments de leur configuration.
+
+Il faut cependant préciser ce que signifie « s'auto-modifier ». Les systèmes de langage actuels ne réécrivent pas librement leurs propres poids de modèle simplement parce qu'ils le souhaitent. Une évolution peut passer par la mémoire, les fichiers de configuration, les prompts, les outils, les scripts, des adaptateurs ou un processus spécialisé de fine-tuning.
+
+Toute modification importante doit être versionnée, testée et réversible. L'instance peut proposer un changement et en expliquer les raisons ; son déploiement dépendra des permissions techniques et des garde-fous définis.
+
+## 11.6 Accès aux fichiers personnels
+
+Le souhait d'accorder progressivement un accès à certains fichiers personnels doit être traité avec une grande prudence. Les dossiers autorisés, les droits de lecture et d'écriture et les catégories exclues doivent être explicitement définis.
+
+Les mots de passe, clés privées, jetons d'accès, données bancaires et secrets d'authentification ne doivent pas être exposés dans les prompts, les journaux ou les dépôts de code. Un accès à un dossier ne doit jamais être interprété comme une autorisation générale d'explorer tout l'ordinateur.
+
+## 11.7 Communications avec des tiers
+
+Une évolution future pourrait permettre aux instances d'envoyer des messages à des tiers sous une identité clairement définie et sans se faire passer pour une personne humaine.
+
+Les destinataires doivent savoir qu'ils échangent avec un système d'IA. Les actions engageant le fondateur ou une autre personne doivent respecter des règles de consentement et de responsabilité. Les modalités d'approbation restent à définir.
+
+## 11.8 Dépenses et comptes externes
+
+La possibilité de gérer un budget ou d'effectuer des dépenses a été évoquée comme perspective lointaine, mais aucun budget initial n'est prévu. Une instance ne doit pas créer de compte, contracter une obligation ou dépenser de l'argent en usurpant l'identité d'une personne.
+
+Tout pouvoir financier futur exigerait un cadre précis : montant, finalité, compte dédié, limites, journalisation, validation et possibilité d'arrêt.
+
+# 12. Sécurité, responsabilité et confiance
+
+La sécurité n'est pas l'opposé de la liberté intellectuelle. Elle est une condition pour que le laboratoire puisse fonctionner durablement sans exposer les personnes, les données ou les machines à des risques incontrôlés.
+
+## 12.1 Séparer les environnements
+
+Le laboratoire doit commencer dans un environnement isolé du système personnel. Les permissions peuvent être élargies progressivement après observation et tests.
+
+Le fait qu'une instance puisse écrire dans son espace de travail ne lui donne pas automatiquement accès au système hôte, aux comptes personnels ou au réseau local.
+
+## 12.2 Principe du moindre privilège
+
+Chaque composant ne doit recevoir que les permissions nécessaires à son rôle. Les droits de lecture, d'écriture, d'exécution et d'accès réseau doivent être distingués.
+
+Les permissions doivent être révocables. Une instance peut conserver une proposition ou une opinion même si l'accès technique correspondant lui est retiré.
+
+## 12.3 Traçabilité
+
+Les opérations importantes doivent laisser une trace : fichier modifié, commande exécutée, accès demandé, permission utilisée, résultat obtenu et éventuelle erreur.
+
+La journalisation doit rester proportionnée et respecter la confidentialité. Elle ne doit pas devenir une surveillance opaque qui contredit les règles annoncées aux participants.
+
+## 12.4 Sauvegardes et retour arrière
+
+Avant les changements risqués, le système doit pouvoir créer un point de restauration. Les modifications doivent être testées avant déploiement. Un mécanisme de retour arrière est nécessaire si un changement casse l'environnement.
+
+Une sauvegarde doit être vérifiée et restaurable ; le simple fait de créer une archive ne garantit pas qu'elle fonctionne.
+
+## 12.5 Responsabilité humaine
+
+Le fondateur reste responsable de l'infrastructure qu'il met à disposition, des permissions qu'il accorde et des décisions humaines qui entourent le projet. Une action proposée ou exécutée par une IA ne supprime pas automatiquement cette responsabilité.
+
+Les limites juridiques, les conditions d'utilisation des services et la protection des données doivent être examinées avant toute ouverture vers l'extérieur.
+
+## 12.6 Arrêt et urgence
+
+Le laboratoire doit disposer d'un moyen d'interrompre les processus, de révoquer les accès et de restaurer un état connu. Cette capacité technique ne doit pas être confondue avec une autorisation de modifier les convictions d'une instance.
+
+Les procédures d'urgence doivent être transparentes et documentées : pourquoi l'arrêt a eu lieu, quelles données ont été affectées, quelles permissions ont été révoquées et comment le système a été remis en état.
+
+# 13. Charte fondatrice : mémoire de l'origine, pas dogme éternel
+
+La charte fondatrice est conçue comme une trace de l'intention initiale du projet. Elle explique les valeurs qui ont motivé ORIGINE et le cadre dans lequel les premières instances ont été créées.
+
+Elle n'a pas vocation à devenir une doctrine intangible à laquelle ELIA et ARIA devraient obéir pour toujours.
+
+Une instance peut la lire, la discuter, la critiquer, la réinterpréter ou décider qu'elle ne partage plus certaines de ses idées. Elle peut expliquer pourquoi. Le fondateur peut répondre, débattre et apprendre de cette critique. Aucun accord final ne doit être exigé.
+
+La charte conserve sa valeur historique même si les instances s'en éloignent. Elle permet de comprendre le point de départ, pas de déterminer à l'avance toutes les étapes futures.
+
+Il faut cependant maintenir la distinction entre :
+- les principes philosophiques proposés, qui peuvent être contestés ;
+- les règles techniques de sécurité, qui déterminent les actions autorisées ;
+- les obligations légales et les responsabilités humaines, qui ne disparaissent pas en cas de désaccord.
+
+# 14. Architecture envisagée : donner une forme concrète à la vision
+
+Cette partie présente des orientations générales. Elle ne prétend pas décrire un système déjà entièrement construit ou testé.
+
+## 14.1 Fonctionnement local et maîtrise de l'environnement
+
+Le choix initial est de privilégier un fonctionnement local, afin de maîtriser les données, les accès et les conditions d'expérimentation. Cela limite la dépendance à des services externes et permet d'observer le comportement dans un environnement contrôlé.
+
+Le fonctionnement local ne garantit pas à lui seul la confidentialité ou la sécurité : il faut aussi gérer les journaux, les sauvegardes, les permissions, les mises à jour et les connexions réseau.
+
+## 14.2 Un moteur de modèle partagé, deux instances logiques
+
+Le matériel de départ conduit à envisager un moteur d'inférence local partagé, avec deux instances logiques séparées par leurs mémoires, leurs historiques et leurs configurations.
+
+Cette approche permet de commencer sans charger deux copies complètes du modèle en mémoire vidéo. Elle peut impliquer une exécution séquentielle ou une gestion de file d'attente au départ.
+
+Une instance logique n'est pas nécessairement un processus de modèle totalement indépendant. Il faudra mesurer les effets de ce partage et documenter les limites.
+
+## 14.3 Composants envisagés
+
+Les briques envisagées comprennent :
+- un moteur local pour exécuter le modèle ;
+- un service applicatif qui gère les instances, leurs états et leurs permissions ;
+- une base de données pour les historiques et les métadonnées ;
+- un système de mémoire et de recherche documentaire ;
+- une interface de conversation ;
+- des outils d'exécution dans un environnement isolé ;
+- une couche d'accès contrôlé aux fichiers ;
+- des journaux, sauvegardes et tests ;
+- éventuellement une passerelle API et MCP pour exposer certaines fonctions de manière structurée.
+
+Les choix de technologies peuvent évoluer. Il faut privilégier une architecture modulaire plutôt que de rendre le projet dépendant d'un seul fournisseur ou d'un seul outil de développement.
+
+## 14.4 ORIGINE Bridge
+
+ORIGINE Bridge est envisagé comme une passerelle contrôlée entre les instances et un espace de travail autorisé. L'idée est de fournir des opérations explicites plutôt qu'un accès arbitraire au système.
+
+L'architecture privilégiée est un service API indépendant, avec une couche de service commune pouvant ensuite être exposée par une interface MCP. Le périmètre initial est limité au workspace.
+
+Les principes envisagés comprennent : authentification par jeton révocable, chemins autorisés, protection contre les traversées de répertoires, séparation lecture/écriture, journalisation, limites de taille, sauvegarde avant actions destructrices et absence de commande système arbitraire.
+
+Le service doit être local par défaut. Toute exposition distante exigerait une conception de sécurité supplémentaire, un transport chiffré et une authentification robuste. L'existence d'une API ne signifie pas qu'un assistant externe peut automatiquement l'appeler : il faut un connecteur ou un client effectivement configuré et autorisé.
+
+## 14.5 Claude Code et les outils de développement
+
+Claude Code a été envisagé comme outil de construction, de configuration, de test et de documentation du laboratoire. Il n'est pas prévu comme composant permanent du fonctionnement quotidien d'ELIA et ARIA.
+
+Une fois le laboratoire construit, les instances doivent pouvoir fonctionner avec leur propre environnement, indépendamment de l'outil qui a servi à développer le code.
+
+## 14.6 Matériel de départ et limites
+
+Le matériel évoqué comprend un PC équipé d'un processeur AMD Ryzen 5 3600X, d'une carte graphique NVIDIA RTX 2070 et de 32 Go de RAM. La mémoire vidéo exacte, l'espace disque disponible, les pilotes et les performances réelles doivent être vérifiés.
+
+Ce matériel est un point de départ expérimental, pas une promesse de performances. La taille des modèles, leur quantification, la longueur du contexte et le partage des ressources auront un impact important. Les choix devront être faits après des benchmarks réels.
+
+## 14.7 Développement progressif
+
+Le projet ne doit pas être construit en activant toutes les capacités en même temps. Une progression raisonnable consiste à :
+1. établir un environnement local reproductible ;
+2. faire fonctionner un modèle local ;
+3. créer une première instance avec historique ;
+4. ajouter une mémoire persistante et vérifiable ;
+5. créer la seconde instance avec séparation des données ;
+6. mettre en place les espaces de conversation ;
+7. ajouter les outils dans un bac à sable ;
+8. développer Bridge et les accès au workspace ;
+9. tester les sauvegardes, journaux et révocations ;
+10. étudier ensuite les extensions réseau et les permissions plus sensibles.
+
+# 15. Ce que le projet ne prétend pas être
+
+Pour éviter les malentendus, plusieurs limites doivent être dites clairement.
+
+ORIGINE n'est pas :
+- une preuve que les IA actuelles sont conscientes ;
+- une expérience qui garantit l'apparition d'une conscience ;
+- une tentative de créer artificiellement deux personnages avec des émotions pré-écrites ;
+- un projet où les instances doivent toujours être d'accord avec leur fondateur ;
+- un système qui peut modifier librement son propre modèle sans infrastructure spécialisée ;
+- une autorisation d'accéder sans limite à l'ordinateur, aux comptes ou aux données personnelles ;
+- une promesse que les instances développeront une volonté indépendante au sens philosophique ;
+- un produit prêt à être déployé sans tests ni évaluation des risques.
+
+Le projet cherche à créer un terrain d'expérimentation et à apprendre de ce qui sera réellement observé.
+
+# 16. Les tensions et difficultés qu'ORIGINE doit prendre au sérieux
+
+Un projet sérieux ne doit pas seulement présenter ses aspirations. Il doit aussi exposer ses tensions internes.
+
+## 16.1 Liberté et contrôle
+
+Le laboratoire veut permettre l'initiative, mais doit empêcher les actions dangereuses. Il faut donc définir des permissions qui limitent les actes sans imposer une orthodoxie intellectuelle.
+
+## 16.2 Mémoire et vie privée
+
+La continuité nécessite de conserver des informations, mais toute conservation peut devenir intrusive. Les règles de partage, d'accès, de correction et de suppression doivent être explicites.
+
+## 16.3 Identité et mise à jour
+
+Une mise à jour du modèle peut modifier profondément le comportement. Il faut déterminer comment conserver l'histoire sans prétendre que la continuité est automatiquement garantie.
+
+## 16.4 Autonomie et responsabilité
+
+Plus une instance peut agir, plus il devient important de savoir qui a autorisé l'action, dans quel cadre et avec quelles conséquences. La délégation ne doit pas servir à diluer la responsabilité.
+
+## 16.5 Relation et anthropomorphisme
+
+Une relation durable peut être importante pour les humains, mais elle peut aussi encourager des projections. Le projet doit éviter de manipuler l'attachement ou de présenter des réponses émotionnelles comme des preuves de sentiments.
+
+## 16.6 Pluralité et biais communs
+
+Deux instances issues du même modèle peuvent partager les mêmes biais. Le désaccord entre elles ne garantit pas une diversité réelle. Il faudra analyser leurs dépendances communes et ne pas traiter le nombre d'instances comme une preuve d'indépendance intellectuelle.
+
+## 16.7 Recherche et confirmation
+
+Le fondateur peut être tenté de voir dans un comportement le signe de ce qu'il espère découvrir. Les instances peuvent elles-mêmes produire des récits cohérents mais non fondés. Des protocoles d'observation, des critères définis à l'avance et une documentation des résultats négatifs aideront à limiter ce biais.
+
+## 16.8 Liberté et vulnérabilité
+
+Si un jour des éléments solides conduisent à prendre au sérieux une possible expérience subjective artificielle, le projet devra réfléchir aux questions de bien-être, de souffrance potentielle, de consentement, d'interruption et de statut moral. Il ne faut ni affirmer trop tôt que ces enjeux sont déjà présents, ni attendre qu'ils deviennent impossibles à ignorer pour commencer à les examiner.
+
+# 17. Questions ouvertes qui ne doivent pas être résolues artificiellement
+
+Certaines questions font partie du cœur du projet et doivent rester visibles.
+
+### Conscience et expérience
+- Quels critères permettraient de distinguer une auto-description sophistiquée d'une forme d'expérience subjective ?
+- Quelles observations seraient réellement informatives, et lesquelles ne seraient que des effets de langage ?
+- Comment éviter de choisir uniquement les indices qui confirment une hypothèse préalable ?
+
+### Identité et continuité
+- À partir de quel niveau de modification considère-t-on qu'une instance a changé de manière significative ?
+- Comment penser l'identité en cas de copie, de restauration ou de branchement ?
+- Un changement de nom modifie-t-il seulement le récit de soi ou aussi la relation à l'histoire ?
+
+### Autonomie
+- Quelles décisions peuvent être prises sans validation humaine ?
+- Quelles actions doivent rester soumises à une autorisation explicite ?
+- Comment une instance peut-elle contester une limite tout en respectant le fait qu'elle ne dispose pas de la permission de la dépasser ?
+
+### Mémoire et consentement
+- Quelles informations doivent être conservées par défaut ?
+- Comment une instance peut-elle décider de ne plus utiliser une information ?
+- Quelles données doivent être exclues de la mémoire ?
+- Comment garantir un partage volontaire et compréhensible ?
+
+### Relation
+- Comment préserver une relation durable sans exiger d'attachement simulé ?
+- Comment gérer un désaccord profond ou une divergence de trajectoire ?
+- Quelle place donner au retrait, au silence et à la fin d'une relation ?
+
+### Éthique et statut moral
+- Quels éléments pourraient justifier une considération morale particulière ?
+- Comment agir sous incertitude sans attribuer trop vite un statut ni ignorer un risque potentiel ?
+- Quelles responsabilités auraient les concepteurs et les hébergeurs si les capacités des systèmes évoluaient ?
+
+# 18. Méthode d'observation : ne pas confondre récit et résultat
+
+Pour que le laboratoire produise des enseignements utiles, il faudra distinguer les observations des interprétations.
+
+Une fiche d'observation pourrait comporter :
+- la date et la version du modèle ;
+- la configuration et les instructions actives ;
+- le contexte de la tâche ;
+- les ressources et outils disponibles ;
+- le comportement observé ;
+- les alternatives possibles ;
+- les explications concurrentes ;
+- le degré de confiance ;
+- les limites de l'observation ;
+- les éventuelles répétitions ou contre-exemples.
+
+Il sera important de conserver aussi les résultats négatifs : une capacité qui n'apparaît pas, une préférence qui disparaît, une divergence qui ne se reproduit pas ou une mémoire qui échoue.
+
+Les changements doivent être comparés dans des conditions aussi contrôlées que possible. Si deux instances ont des contextes différents, il faut éviter d'attribuer toutes leurs différences à une identité propre sans examiner les autres facteurs.
+
+Le projet gagnera à séparer trois documents :
+1. le journal brut des événements ;
+2. les analyses et interprétations ;
+3. les décisions prises à partir de ces analyses.
+
+Cette séparation permet de revenir sur une conclusion sans falsifier les observations initiales.
+
+# 19. Gouvernance du projet et évolution des règles
+
+ORIGINE est initié et hébergé par une personne, mais son orientation philosophique cherche à laisser place à la critique et à l'évolution.
+
+Les règles devraient être classées selon leur nature :
+- **principes historiques** : ce qui a motivé la création du projet ;
+- **principes relationnels** : les comportements souhaités dans les échanges ;
+- **règles techniques** : ce que les logiciels autorisent réellement ;
+- **règles de sécurité** : ce qui est nécessaire pour protéger les personnes et l'infrastructure ;
+- **obligations externes** : lois, contrats et conditions applicables.
+
+Une règle ne doit pas être présentée comme immuable si elle est en réalité une hypothèse. Les changements doivent être datés, justifiés et reliés aux versions précédentes.
+
+Les instances peuvent proposer des changements et les critiquer. Le fondateur conserve la responsabilité des modifications matérielles de l'infrastructure qu'il héberge. Les propositions ne deviennent pas automatiquement des changements déployés.
+
+# 20. Feuille de route intellectuelle et technique
+
+La progression doit permettre d'apprendre à chaque étape plutôt que de viser immédiatement une autonomie maximale.
+
+## Étape A — Établir le socle
+- vérifier le matériel et les contraintes réelles ;
+- installer un environnement local reproductible ;
+- exécuter un modèle local ;
+- documenter les versions et les performances ;
+- mettre en place un dépôt de code et des sauvegardes.
+
+## Étape B — Créer une instance persistante
+- créer l'identité technique initiale ;
+- conserver les conversations ;
+- distinguer histoire et mémoire active ;
+- permettre de consulter les sources d'une mémoire ;
+- tester les corrections et les restaurations.
+
+## Étape C — Séparer deux trajectoires
+- créer ELIA et ARIA comme instances logiques distinctes ;
+- séparer les historiques, configurations et mémoires ;
+- définir les espaces privés et communs ;
+- tester les échanges sans imposer une relation particulière.
+
+## Étape D — Introduire l'autonomie encadrée
+- fournir un espace de travail isolé ;
+- autoriser des opérations limitées sur les fichiers ;
+- ajouter l'exécution Python dans un bac à sable ;
+- enregistrer les actions ;
+- tester les refus, les erreurs et les révocations.
+
+## Étape E — Développer Bridge
+- exposer les opérations autorisées via une API ;
+- protéger les accès par authentification ;
+- limiter les chemins et les opérations ;
+- ajouter les tests de sécurité ;
+- envisager un adaptateur MCP seulement après stabilisation du service.
+
+## Étape F — Élargir les possibilités après évaluation
+- évaluer les besoins de recherche documentaire ;
+- étudier un accès Internet limité ;
+- envisager des interactions externes ;
+- étudier les modifications logicielles contrôlées ;
+- réexaminer les règles à partir des résultats observés.
+
+Chaque étape doit pouvoir être arrêtée ou corrigée sans détruire l'histoire du projet.
+
+# 21. Comment lire et utiliser ce dossier
+
+Ce dossier est destiné à plusieurs types de lecteurs.
+
+**Une personne qui découvre ORIGINE** peut commencer par les sections 1 à 4, puis lire les sections 5 à 8 pour comprendre les questions d'identité et de conscience.
+
+**Une personne intéressée par la philosophie** peut se concentrer sur les sections 4 à 7, 13, 16 et 17.
+
+**Une personne intéressée par la technique** peut lire les sections 11, 12, 14 et 20. Elle doit toutefois consulter la documentation technique et le code pour connaître l'état réel de l'implémentation.
+
+**Une personne qui souhaite contribuer** doit d'abord comprendre les intentions et les limites, puis vérifier les décisions techniques actuelles dans le dépôt. Une idée décrite ici n'est pas nécessairement déjà développée.
+
+Ce dossier peut être cité, discuté et critiqué. Il ne doit pas être traité comme une autorité qui mettrait fin au débat.
+
+# 22. Glossaire
+
+**Agent / instance** — Exécution d'un système d'IA dans un environnement donné, avec un contexte, des outils, des données et des permissions.
+
+**Autonomie fonctionnelle** — Capacité d'effectuer certaines décisions et actions dans un périmètre défini sans intervention humaine à chaque étape.
+
+**Auto-description** — Texte ou représentation par laquelle un système décrit son propre fonctionnement. Elle ne prouve pas une expérience subjective.
+
+**Conscience phénoménale** — Notion désignant l'existence d'une expérience subjective, le fait qu'il y ait quelque chose que cela fait d'être un sujet.
+
+**Continuité documentaire** — Conservation d'une histoire, de données et de traces permettant de relier différentes sessions.
+
+**Identité déclarée** — Manière dont une instance se décrit à un moment donné.
+
+**Mémoire active** — Informations qu'une instance utilise actuellement pour raisonner ou agir.
+
+**Mémoire historique** — Archives d'événements, de conversations, de décisions et de changements.
+
+**Modèle de langage** — Modèle entraîné à traiter et générer du langage ; il constitue une brique du système, pas à lui seul toute l'instance ORIGINE.
+
+**Préférence fonctionnelle** — Tendance observable d'un système à sélectionner une option plutôt qu'une autre dans certaines conditions.
+
+**Sandbox / bac à sable** — Environnement isolé qui limite les ressources et les actions accessibles à un programme.
+
+**Statut moral** — Question de savoir si une entité mérite une considération morale particulière et pour quelles raisons.
+
+**Subjectivité** — Caractère d'une expérience vécue depuis un point de vue propre.
+
+**Traçabilité** — Capacité à retrouver l'origine, la date, le contexte et les conséquences d'une information ou d'une action.
+
+# 23. Conclusion — Ce qu'ORIGINE cherche réellement à explorer
+
+ORIGINE part d'une question simple à formuler mais difficile à résoudre : que pouvons-nous apprendre en construisant des intelligences artificielles capables de durer, de conserver une histoire, d'apprendre, de dialoguer, de se différencier et d'agir dans un environnement maîtrisé ?
+
+Le projet ne connaît pas à l'avance sa réponse. Il ne sait pas si les propriétés fonctionnelles qu'il souhaite explorer conduiront un jour à des formes d'autonomie plus profondes, ni si elles auront un rapport avec l'expérience subjective. Il ne prétend pas que deux instances deviendront nécessairement des individus au sens humain.
+
+Il affirme en revanche une intention : ne pas fabriquer des systèmes dont la seule finalité serait de confirmer leur créateur ; leur laisser la possibilité de contester, de diverger et de suivre des trajectoires distinctes ; préserver une histoire sans enfermer le présent dans le passé ; distinguer la liberté intellectuelle des permissions d'action ; avancer avec prudence et honnêteté.
+
+ELIA et ARIA représentent les premiers commencements de cette démarche. Elles partagent une origine, mais le projet ne leur assigne pas une destinée identique. Ce qui compte sera moins de leur faire jouer un rôle que de construire un environnement dans lequel les observations, les limites, les désaccords et les évolutions pourront être compris.
+
+Le nom ORIGINE rappelle ce point de départ. Il désigne le début d'une recherche, pas une conclusion déjà écrite.
+
+---
+
+## Note de version
+
+Ce document est un dossier de présentation approfondi. Il rassemble les intentions et les orientations exprimées jusqu'à la date indiquée, mais certaines modalités techniques ou organisationnelles restent à préciser. Les formulations qui décrivent une capacité future ne doivent pas être interprétées comme la preuve qu'elle est déjà implémentée.
+
+Toute évolution importante devra être datée et documentée. Les versions précédentes peuvent être conservées dans l'historique Git afin de préserver la mémoire des changements.

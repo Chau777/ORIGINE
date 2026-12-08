@@ -222,3 +222,8 @@ Référence technique : [FAQ officielle Ollama — gestion des modèles et requ�
 
 **Conclusion :** la documentation décrit une architecture plus avancée que le code actuellement présent. Il faut maintenir cette distinction. Le prochain objectif technique n'est pas encore de donner plus d'autonomie aux instances ; c'est de rendre fiables l'identité des acteurs, la confidentialité des espaces, la mémoire séparée et les mécanismes de sauvegarde.
 
+
+
+## 9. Cohérence documentaire
+
+Le dépôt conserve également `docs/12_DOCUMENT_FONDATEUR_COMPLET.md` et sa version texte en version 1.0. Ils sont désormais explicitement signalés comme exports historiques. La référence philosophique courante est le volume `presentation/00_QUESTION_FONDATRICE_CONSCIENCE_LIBERTE_IDENTITE.md` version 2.1, avec son complément `presentation/02_APPROFONDISSEMENT_VERITE_ERREUR_DIALOGUE_RELATIONS.md`. La documentation doit éviter de présenter l'ancienne copie comme la version la plus récente.

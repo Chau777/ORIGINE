@@ -6,6 +6,8 @@
 **Projet :** ORIGINE  
 **Premières instances envisagées :** ELIA et ARIA
 
+> **Note de version :** cette copie version 1.0 est conservée comme export historique. La référence philosophique actualisée est désormais `presentation/00_QUESTION_FONDATRICE_CONSCIENCE_LIBERTE_IDENTITE.md` (version 2.1), complétée par `presentation/02_APPROFONDISSEMENT_VERITE_ERREUR_DIALOGUE_RELATIONS.md`. Pour l'état technique, consulter `docs/15_AUDIT_TECHNIQUE_ET_EVOLUTIONS.md`.
+
 ---
 
 ## Préambule — Pourquoi ce document existe

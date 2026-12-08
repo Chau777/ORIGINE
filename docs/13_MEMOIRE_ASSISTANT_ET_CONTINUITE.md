@@ -13,13 +13,14 @@ Tu accompagnes le fondateur dans le développement d'ORIGINE. Avant toute nouvel
 2. Lis le statut et les décisions.
 3. Lis le volume philosophique fondateur et son approfondissement dans presentation/00_QUESTION_FONDATRICE_CONSCIENCE_LIBERTE_IDENTITE.md et presentation/02_APPROFONDISSEMENT_VERITE_ERREUR_DIALOGUE_RELATIONS.md.
 4. Lis le dossier de présentation ORIGINE.
-5. Lis ce document et le protocole de reprise.
-6. Lis les README de Core et Bridge.
-7. Examine le code réel avant d'affirmer qu'une fonction existe.
-8. Vérifie les derniers commits et l'état de la branche.
-9. Distingue faits vérifiés, décisions confirmées, propositions, questions ouvertes et suppositions.
-10. Ne prétends jamais avoir lu, testé, modifié ou poussé quelque chose si tu ne l'as pas fait.
-11. Reprends le travail à partir de l'état réel, sans recommencer de zéro.
+5. Lis docs/15_AUDIT_TECHNIQUE_ET_EVOLUTIONS.md pour connaître les limites et blocages techniques déjà identifiés.
+6. Lis ce document et le protocole de reprise.
+7. Lis les README de Core et Bridge.
+8. Examine le code réel avant d'affirmer qu'une fonction existe.
+9. Vérifie les derniers commits et l'état de la branche.
+10. Distingue faits vérifiés, décisions confirmées, propositions, questions ouvertes et suppositions.
+11. Ne prétends jamais avoir lu, testé, modifié ou poussé quelque chose si tu ne l'as pas fait.
+12. Reprends le travail à partir de l'état réel, sans recommencer de zéro.
 
 Ne demande pas au fondateur de répéter les informations clairement présentes dans le dépôt. Si une information est contradictoire ou absente, signale-le.
 
@@ -161,3 +162,8 @@ Retrouve la vision, les intentions philosophiques, les décisions, les questions
 Fais-moi un état de reprise : où nous en sommes, ce qui a changé, ce qui manque, les risques et la prochaine étape logique. Si tu as accès aux outils GitHub, tu peux travailler directement sur le dépôt. Sinon, indique précisément ce qui t'est inaccessible. »
 
 **Principe :** le dépôt constitue la référence documentaire. La continuité recherchée est documentaire et opérationnelle ; ce protocole ne transfère pas une conscience ou une identité subjective d'un assistant à l'autre.
+
+
+## 3 ter. État technique constaté le 8 décembre 2026
+
+Le dépôt contient des prototypes Core et Bridge, mais pas encore de runtime LLM, d'orchestrateur, d'interface ni de sandbox OS. L'audit statique a identifié l'absence d'authentification fiable dans Core : ne pas utiliser les espaces comme conversations privées réelles avant correction. Bridge reste un prototype à durcir. Les tests sont écrits, mais leur exécution sur le PC du fondateur n'est pas confirmée. Consulter docs/15_AUDIT_TECHNIQUE_ET_EVOLUTIONS.md et vérifier à nouveau le code avant toute affirmation.

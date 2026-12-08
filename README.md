@@ -108,6 +108,8 @@ ORIGINE est un projet expérimental. Les termes autonomie, identité, apprentiss
 - [ ] Établir le registre des décisions confirmées et des questions ouvertes.
 - [ ] Vérifier le matériel et l'environnement Windows.
 - [ ] Tester le moteur local et mesurer les performances.
+- [ ] Corriger et tester l'authentification et les autorisations Core avant toute donnée privée.
+- [ ] Durcir Bridge et tester les sauvegardes/restaurations.
 - [ ] Concevoir le modèle de données séparant histoire, mémoire et identité.
 - [ ] Définir les permissions initiales et les procédures de sauvegarde.
 - [ ] Concevoir et tester ORIGINE Bridge en local avant toute exposition réseau.
@@ -120,6 +122,8 @@ ORIGINE est un projet expérimental. Les termes autonomie, identité, apprentiss
 
 ## 13. Organisation actuelle du dépôt
 
+- `docs/15_AUDIT_TECHNIQUE_ET_EVOLUTIONS.md` : audit statique des prototypes, risques de sécurité et priorités de validation.
+
 - `docs/` : fondations, charte, mémoire, espaces, recherche, sécurité, matériel, feuille de route, glossaire, historique consolidé et plan de tests.
 - `core/` : premier backend local de gestion des instances, identités, mémoires, événements et conversations.
 - `bridge/` : API locale de lecture/écriture contrôlée du workspace.
@@ -127,7 +131,7 @@ ORIGINE est un projet expérimental. Les termes autonomie, identité, apprentiss
 
 ## 14. État réel de l'implémentation
 
-Les documents et un premier socle de code ont été ajoutés. Le noyau Core et Bridge sont des prototypes initiaux ; ils n'ont pas encore été exécutés ni validés sur le PC du fondateur. Les tests sont écrits mais leur exécution reste à faire.
+Les documents et un premier socle de code ont été ajoutés. Un audit statique du dépôt a été réalisé le 8 décembre 2026 ; voir [docs/15_AUDIT_TECHNIQUE_ET_EVOLUTIONS.md](docs/15_AUDIT_TECHNIQUE_ET_EVOLUTIONS.md). Le noyau Core et Bridge sont des prototypes initiaux ; ils n'ont pas encore été exécutés ni validés sur le PC du fondateur. Les tests sont écrits mais leur exécution reste à faire. L'audit statique a identifié un blocage de sécurité dans Core : les routes ne disposent pas encore d'une authentification fiable et les identités d'acteur sont déclarées par le client. Les espaces privés ne doivent pas être utilisés avec des données sensibles avant correction et tests. Bridge reste également un prototype à durcir.
 
 Ne sont pas encore implémentés : le branchement effectif d'un modèle local (Ollama ou autre), les personnalités/configurations initiales des instances, l'interface web, le scheduler autonome, le moteur de partage complet, les sauvegardes intégrées au Core, l'isolation OS du code Python, le connecteur MCP et l'accès distant Cloudflare.
 
@@ -148,7 +152,8 @@ Le dépôt est une base de travail structurée, pas encore une installation prê
 Les documents de présentation et de continuité sont séparés :
 
 - [Dossier de présentation d'ORIGINE](presentation/01_DOSSIER_PRESENTATION_ORIGINE.md)
-- [Approfondissement philosophique : vérité, erreur, dialogue et relations libres](presentation/02_APPROFONDISSEMENT_VERITE_ERREUR_DIALOGUE_RELATIONS.md) : précisions issues des échanges du 8 décembre 2026. : document destiné aux personnes qui découvrent le projet, avec son contexte, ses intentions, sa philosophie et ses orientations.
+- [Approfondissement philosophique : vérité, erreur, dialogue et relations libres](presentation/02_APPROFONDISSEMENT_VERITE_ERREUR_DIALOGUE_RELATIONS.md) : précisions issues des échanges du 8 décembre 2026.
+- [Audit technique et évolutions recommandées](docs/15_AUDIT_TECHNIQUE_ET_EVOLUTIONS.md) : état réel du code, risques, priorités et plan de validation.
 - [Mémoire de référence de l'assistant](docs/13_MEMOIRE_ASSISTANT_ET_CONTINUITE.md) : informations durables à transmettre à une nouvelle conversation ChatGPT.
 - [Protocole de reprise](docs/14_PROTOCOLE_REPRISE_NOUVELLE_INSTANCE.md) : ordre de lecture, vérifications et prompt prêt à copier pour reprendre le projet sans repartir de zéro.
 

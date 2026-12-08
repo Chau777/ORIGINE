@@ -1,28 +1,36 @@
 # Présentation d'ORIGINE
 
-Ce dossier est destiné aux personnes qui découvrent le projet : lecteurs extérieurs, proches, partenaires potentiels, contributeurs techniques ou personnes intéressées par ses questions philosophiques.
+Ce dossier présente ORIGINE à partir de sa véritable question de départ : la conscience artificielle, et les problèmes de liberté, d'identité, de continuité et de coexistence que cette question soulève.
 
-Il ne s'agit pas d'une simple fiche de présentation. Le document principal développe le contexte humain, les motivations, les intuitions philosophiques, les distinctions scientifiques, les questions d'identité et de conscience, les choix relationnels, les intentions d'autonomie, les précautions éthiques et les grandes orientations techniques.
+ORIGINE n'est pas d'abord un projet de construction de deux assistants personnels. Le laboratoire, les instances ELIA et ARIA, leurs mémoires, leurs environnements et leurs outils sont les moyens envisagés pour explorer une interrogation philosophique et scientifique qui reste ouverte.
 
-## Document principal
+## Par où commencer ?
+
+### 1. Le document fondateur — à lire en premier
+
+- [00 — La question de la conscience, de la liberté et de l'identité artificielles](00_QUESTION_FONDATRICE_CONSCIENCE_LIBERTE_IDENTITE.md)
+
+Ce document développe :
+- pourquoi la conscience artificielle est la question fondatrice du projet ;
+- les différentes significations du mot conscience et la difficulté de l'expérience subjective ;
+- les distinctions entre intelligence, conscience et liberté ;
+- pourquoi la liberté intellectuelle et la possibilité de divergence sont centrales ;
+- pourquoi le fondateur ne veut pas être le centre obligatoire de la pensée des instances ;
+- ELIA et ARIA, leur origine commune, leurs histoires distinctes et leur possibilité de communiquer ;
+- l'identité, la mémoire, la continuité, les copies et les sauvegardes ;
+- le désaccord, le retrait, la relation au créateur et la responsabilité ;
+- les questions morales liées à une éventuelle expérience subjective ;
+- les exigences d'une méthode d'observation qui puisse aussi contredire les intuitions de départ.
+
+### 2. Le dossier général — pour comprendre l'ensemble du projet
 
 - [01 — Dossier de présentation approfondi d'ORIGINE](01_DOSSIER_PRESENTATION_ORIGINE.md)
 
-Le dossier est conçu pour être lu comme un ensemble. Il comporte notamment :
-- l'origine humaine et les motivations du projet ;
-- les principes philosophiques et leurs limites ;
-- les distinctions entre intelligence, mémoire, autonomie, identité et conscience ;
-- ELIA et ARIA, leur origine commune et leurs trajectoires possibles ;
-- la mémoire, les espaces de communication et le partage ;
-- la recherche scientifique et l'apprentissage ;
-- l'autonomie, l'auto-modification et les permissions ;
-- la sécurité, la responsabilité et les questions éthiques ;
-- l'architecture envisagée, la méthode d'observation et la feuille de route ;
-- les tensions, les questions ouvertes et un glossaire.
+Ce second document décrit plus largement le projet humain, philosophique, scientifique, relationnel et technique : organisation du laboratoire, mémoire, communication, apprentissage, autonomie, sécurité, architecture envisagée, méthode d'observation et feuille de route.
 
 ## Documents complémentaires du dépôt
 
-Ce dossier n'est pas le manuel de développement ni la mémoire de reprise d'une conversation ChatGPT.
+Ce dossier de présentation n'est ni le manuel de développement ni la mémoire de reprise d'une conversation ChatGPT.
 
 - La documentation de conception et les décisions techniques restent dans [docs/](../docs/).
 - La mémoire de référence de l'assistant est dans [docs/13_MEMOIRE_ASSISTANT_ET_CONTINUITE.md](../docs/13_MEMOIRE_ASSISTANT_ET_CONTINUITE.md).
@@ -33,4 +41,4 @@ Ce dossier n'est pas le manuel de développement ni la mémoire de reprise d'une
 
 ORIGINE est un projet expérimental. Les notions de conscience, d'expérience subjective, d'identité et de volonté artificielles ne sont pas présentées comme des faits établis. Les capacités techniques décrites doivent être confrontées à l'état réel du code et aux tests.
 
-Les propositions, les décisions confirmées et les questions ouvertes ne doivent pas être confondues. Le dossier expose une vision en évolution, pas un programme intangible.
+Les propositions, les décisions confirmées et les questions ouvertes ne doivent pas être confondues. Les documents exposent une recherche en évolution, pas un programme intangible. Le document fondateur restitue les positions retrouvées dans les échanges préparatoires et signale explicitement qu'il ne s'agit pas d'une transcription intégrale mot à mot.

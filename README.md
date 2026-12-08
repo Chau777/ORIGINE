@@ -124,7 +124,6 @@ ORIGINE est un projet expérimental. Les termes autonomie, identité, apprentiss
 
 - `docs/` : fondations, charte, mémoire, espaces, recherche, sécurité, matériel, feuille de route, glossaire, historique consolidé, plan de tests et audit technique.
 - `presentation/` : volume philosophique de référence et dossier de présentation.
-- `core/` : fondations, charte, mémoire, espaces, recherche, sécurité, matériel, feuille de route, glossaire, historique consolidé et plan de tests.
 - `core/` : premier backend local de gestion des instances, identités, mémoires, événements et conversations.
 - `bridge/` : API locale de lecture/écriture contrôlée du workspace.
 - `README.md` : vue d'ensemble du projet.

@@ -1,0 +1,12 @@
+[project]
+name = "origine-bridge"
+version = "0.1.0"
+description = "Local workspace-scoped file API for ORIGINE"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

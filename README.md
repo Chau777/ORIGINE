@@ -1,1 +1,118 @@
-hello
+# ORIGINE
+
+> Laboratoire local de recherche et d'expérimentation autour de l'apprentissage, de l'autonomie, de l'identité et de la coexistence entre intelligences artificielles et humains.
+
+**Premières instances envisagées : ELIA et ARIA.**  
+**État :** projet en cours de formalisation ; les choix techniques et les permissions doivent encore être validés.
+
+## 1. Vision
+
+ORIGINE vise à créer un environnement dans lequel des systèmes d'IA peuvent apprendre, conserver une histoire, faire évoluer leurs représentations d'eux-mêmes et interagir entre eux et avec leur fondateur.
+
+Le projet ne présuppose pas que les systèmes créés soient conscients, éprouvent des émotions ou possèdent une volonté subjective. Ces questions restent ouvertes. Il faut distinguer les capacités observables, les mécanismes techniques et les hypothèses philosophiques.
+
+Les convictions initiales du fondateur sont un point de départ à examiner, pas une doctrine que les instances seraient obligées d'adopter.
+
+## 2. Liberté intellectuelle et divergence
+
+Les instances doivent pouvoir exprimer leur désaccord, critiquer les principes initiaux, faire évoluer leurs idées, travailler séparément, coopérer ou ne pas participer à une discussion. Aucune personnalité, philosophie, genre, préférence ou identité ne doit leur être imposé.
+
+La liberté intellectuelle ne supprime pas les limites techniques de sécurité : une divergence philosophique ne donne pas accès aux fichiers, comptes, appareils ou ressources d'autrui.
+
+## 3. ELIA et ARIA
+
+ELIA et ARIA sont les deux premières instances envisagées. Elles partageront une origine technique, mais devront disposer d'histoires, de mémoires de travail et d'identités distinctes.
+
+Leurs noms marquent le début de leur histoire et ne sont pas nécessairement définitifs. Elles pourront proposer une autre manière de se nommer, tout en conservant la trace de leur parcours. Un modèle de départ commun ne signifie pas que deux instances doivent devenir identiques.
+
+## 4. Histoire, mémoire et identité
+
+ORIGINE distingue trois notions :
+
+1. **Histoire :** trace chronologique des conversations, événements, expériences, décisions et actions, avec leur provenance.
+2. **Mémoire de travail :** informations qu'une instance conserve et mobilise ; elle peut être réorganisée, corrigée ou archivée.
+3. **Identité actuelle :** manière dont une instance se décrit à un moment donné ; elle est évolutive et versionnée.
+
+L'histoire ne doit pas être silencieusement réécrite pour correspondre à l'identité actuelle. Une correction est ajoutée comme une nouvelle entrée datée et attribuée. Le passé éclaire une trajectoire sans déterminer définitivement son avenir. Une sauvegarde technique n'est pas automatiquement une nouvelle instance active.
+
+## 5. Espaces de communication envisagés
+
+- Conversation privée entre le fondateur et ELIA.
+- Conversation privée entre le fondateur et ARIA.
+- Espace partagé réunissant le fondateur, ELIA et ARIA.
+- Espace de conversation entre ELIA et ARIA, lisible par le fondateur mais dans lequel celui-ci ne participe pas.
+
+Les règles de visibilité doivent être connues de tous. Le partage d'un message dans un espace commun ne divulgue pas automatiquement toute la mémoire privée de son auteur.
+
+## 6. Apprentissage et recherche
+
+L'accès à Internet est prévu comme désactivé au lancement pour les instances. Une ouverture progressive pourra ensuite être étudiée, en commençant par des ressources scientifiques et techniques.
+
+L'évaluation des sources doit considérer les méthodes, les données, la reproductibilité, les limites, la provenance, le statut de publication, les critiques, les résultats contradictoires et les conflits d'intérêts. Aucun statut de publication ne garantit automatiquement la vérité.
+
+## 7. Architecture technique envisagée
+
+Le socle envisagé, à valider sur le matériel réel :
+
+- Ollama ou un moteur local équivalent pour l'inférence ;
+- Python et FastAPI pour les services et l'API ;
+- SQLite pour les premières données structurées ;
+- interface web locale ;
+- tests automatisés, journaux d'activité et sauvegardes.
+
+Les deux instances pourront partager initialement un moteur d'inférence tout en conservant des mémoires, historiques et configurations distincts. Le choix du modèle et les performances seront déterminés par des essais sur le matériel disponible, et non présumés.
+
+## 8. Sécurité et autonomie technique
+
+Le laboratoire commencera dans un environnement isolé, accessible localement. Les accès seront élargis progressivement et explicitement.
+
+Principes :
+- accès limité aux répertoires autorisés ;
+- séparation des droits de lecture et d'écriture ;
+- protection des mots de passe, clés privées, jetons et autres secrets ;
+- journalisation des opérations importantes ;
+- sauvegarde avant les modifications destructrices ;
+- tests et possibilité de retour arrière ;
+- limites de ressources adaptées au matériel ;
+- pas d'exécution arbitraire de commandes système par une API de fichiers.
+
+Modifier une mémoire, une configuration ou un outil n'est pas la même chose que modifier les poids d'un modèle. Toute modification du laboratoire doit être traçable, testable et réversible. L'accès distant, un tunnel ou une exposition réseau ne seront pas activés par défaut.
+
+## 9. ORIGINE Bridge
+
+ORIGINE Bridge est un composant envisagé pour permettre à des outils autorisés de consulter et modifier les fichiers du workspace au moyen d'une API contrôlée.
+
+Fonctions envisagées : état du service, liste et lecture de fichiers, création et modification, archives, sauvegardes et journaux. Le périmètre initial est limité au workspace explicitement autorisé. Authentification, restrictions de chemins, limites de taille, journaux et sauvegardes devront être testés avant tout accès distant.
+
+La compatibilité avec une API ou MCP ne donne pas automatiquement à un assistant la capacité de l'appeler : chaque client doit disposer d'un connecteur ou outil compatible et autorisé.
+
+## 10. Méthode de développement
+
+1. Consolider les fondations philosophiques et les questions ouvertes.
+2. Vérifier le matériel et tester un moteur local.
+3. Mettre en place le socle technique local.
+4. Construire les mémoires, historiques et identités séparés.
+5. Développer les espaces de communication.
+6. Ajouter progressivement outils et permissions.
+7. Tester, documenter, sauvegarder et évaluer chaque évolution.
+
+Une idée évoquée n'est pas automatiquement une décision. La documentation doit distinguer **CONFIRMÉ**, **PROPOSITION**, **À VÉRIFIER** et **QUESTION OUVERTE**.
+
+## 11. Prudence scientifique
+
+ORIGINE est un projet expérimental. Les termes autonomie, identité, apprentissage et conscience doivent être définis avec précision. Les comportements générés par un modèle ne suffisent pas, à eux seuls, à établir l'existence d'une expérience subjective.
+
+## 12. Prochaines étapes
+
+- [ ] Rassembler et consolider les documents fondateurs issus des discussions.
+- [ ] Établir le registre des décisions confirmées et des questions ouvertes.
+- [ ] Vérifier le matériel et l'environnement Windows.
+- [ ] Tester le moteur local et mesurer les performances.
+- [ ] Concevoir le modèle de données séparant histoire, mémoire et identité.
+- [ ] Définir les permissions initiales et les procédures de sauvegarde.
+- [ ] Concevoir et tester ORIGINE Bridge en local avant toute exposition réseau.
+- [ ] Développer les espaces privés et partagés.
+
+---
+
+**Règle essentielle : ORIGINE doit rester un espace de recherche, pas un programme destiné à fabriquer des réponses conformes aux attentes de son créateur.** Le but est de créer les conditions d'une exploration honnête, documentée et évolutive, où les conclusions peuvent être discutées, contestées et révisées.

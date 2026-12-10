@@ -161,3 +161,11 @@ La mémoire de référence est une synthèse documentaire, pas une transcription
 ## 17. Dossier de transmission et analyse approfondie
 
 - [Dossier de transmission et analyse approfondie](presentation/03_DOSSIER_TRANSMISSION_ANALYSE_APPROFONDIE.md) : synthèse complète destinée à transmettre ORIGINE à une personne ou une nouvelle instance d'assistance. Le document rassemble les fondations philosophiques, les positions du fondateur, les tensions et garde-fous, l'analyse scientifique de la conscience, l'état réel du dépôt, l'audit technique et sécurité, le matériel, la méthode expérimentale, la feuille de route et un protocole de reprise. Version 1.0 — 8 décembre 2026.
+
+
+## 18. Projet d'inférence locale avec Colibrì
+
+- [Section du projet Colibrì](projets/inference-locale-colibri/README.md)
+- [Cahier des charges complet pour Claude Code](projets/inference-locale-colibri/CAHIER_DES_CHARGES_COLIBRI_ORIGINE.md) : étude de faisabilité, définitions techniques, matériel connu et inconnu, architecture cible, sécurité, benchmark, phases de développement et questions à clarifier avant toute implémentation.
+
+**Statut : cadrage uniquement.** Aucun runtime Colibrì, modèle ou adaptateur n'a été installé ou intégré. La première étape demandée à Claude Code est une analyse sans modification, suivie de questions au fondateur. Aucun téléchargement, installation ou développement ne doit commencer sans autorisation explicite.

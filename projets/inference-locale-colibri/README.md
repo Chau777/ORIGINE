@@ -4,7 +4,8 @@ Cette section du dépôt documente l'étude d'intégration de [Colibrì](https:/
 
 ## Document de référence
 
-- [Cahier des charges complet et protocole de clarification pour Claude Code](CAHIER_DES_CHARGES_COLIBRI_ORIGINE.md)
+- [Cahier des charges complet et protocole de clarification pour Claude Code (Markdown)](CAHIER_DES_CHARGES_COLIBRI_ORIGINE.md)
+- [Version texte simple à transmettre](CAHIER_DES_CHARGES_COLIBRI_ORIGINE.txt)
 
 ## Statut
 
